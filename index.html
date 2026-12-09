@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#142b45">
 <link rel="manifest" href="manifest.json">
 <title>Javier al Día</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#faf8f2;color:#142b45;font:16px system-ui}
@@ -31,135 +32,490 @@ a{color:inherit}
 .dark{background:#17212c;color:#eee}
 .active{background:#142b45;color:white}
 footer{text-align:center;font-size:12px;opacity:.7;padding:30px}
-@media(max-width:650px){#content{grid-template-columns:1fr}main{padding:12px}}
+
+#musicPlayer{
+background:#142b45;
+color:white;
+border:1px solid #b79a60;
+border-radius:12px;
+padding:20px;
+margin:20px 0;
+}
+
+.musicLabel{
+color:#d9b56c;
+font-size:12px;
+letter-spacing:3px;
+font-weight:bold;
+}
+
+.musicLayout{
+display:flex;
+align-items:center;
+gap:24px;
+margin-top:12px;
+}
+
+.musicInfo{flex:1;min-width:0}
+.musicInfo h2{margin:8px 0;font-size:26px}
+.musicInfo p{line-height:1.6;color:#e0e5eb}
+.musicInfo a{color:#d9b56c}
+
+#videoBox{
+width:360px;
+max-width:100%;
+flex-shrink:0;
+}
+
+#videoBox iframe{
+width:100%;
+aspect-ratio:16/9;
+min-height:200px;
+border:0;
+border-radius:8px;
+display:block;
+}
+
+#playSong{
+background:#d9b56c;
+color:#142b45;
+font-weight:bold;
+border:0;
+margin:8px 0;
+}
+
+#artistPhoto{
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:8px;
+}
+
+#artistCredit{
+font-size:11px;
+color:#d9b56c;
+}
+
+#musicPlayer[hidden],
+#artistPhoto[hidden],
+#videoBox[hidden],
+#playSong[hidden]{
+display:none;
+}
+
+@media(max-width:650px){
+#content{grid-template-columns:1fr}
+main{padding:12px}
+.musicLayout{flex-direction:column;align-items:stretch}
+#videoBox{width:100%}
+article:first-child h3{font-size:26px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <small>TU PERIÓDICO DIGITAL</small>
 <h1>JAVIER AL DÍA</h1>
 <i>Cada mañana, mejor informado.</i>
 </header>
+
 <main>
+
 <div>
 <select id="dates" aria-label="Ediciones"></select>
 <button id="theme">☾ / ☀</button>
 <button id="saved">☆ Guardados</button>
 </div>
+
 <nav id="nav"></nav>
+
+<section id="musicPlayer" hidden>
+
+<div class="musicLabel">
+♫ LA CANCIÓN DE LA MAÑANA
+</div>
+
+<div class="musicLayout">
+
+<div class="musicInfo">
+
+<img id="artistPhoto" alt="Fotografía del artista" hidden>
+<div id="artistCredit"></div>
+
+<h2 id="songTitle"></h2>
+<p id="songSummary"></p>
+
+<button id="playSong" hidden>
+▶ Reproducir canción
+</button>
+
+<p>
+<a id="songLink"
+target="_blank"
+rel="noopener noreferrer">
+Escuchar en YouTube
+</a>
+</p>
+
+</div>
+
+<div id="videoBox" hidden></div>
+
+</div>
+
+</section>
+
 <h2 id="heading"></h2>
 <section id="content"></section>
-<footer>Javier al Día · Información, actualidad y buena música</footer>
+
+<footer>
+Javier al Día · Información, actualidad y buena música
+</footer>
+
 </main>
+
 <script>
-const cats=['Portada','Chile','Atacama','Economía','Minería','Fiscalización','Mundo','Tecnología','Deportes','Música'];
-let editions=[],cat='Portada';
+
+const cats=[
+'Portada','Chile','Atacama','Economía',
+'Minería','Fiscalización','Mundo',
+'Tecnología','Deportes','Música'
+];
+
+let editions=[];
+let cat='Portada';
+let currentSong='';
 let fav=JSON.parse(localStorage.getItem('fav')||'[]');
+
 const $=id=>document.getElementById(id);
 
+function safeUrl(value){
+try{
+const url=new URL(value);
+return url.protocol==='https:'||
+url.protocol==='http:';
+}catch{
+return false;
+}
+}
+
+function videoId(song){
+
+if(/^[A-Za-z0-9_-]{11}$/.test(song.videoId||'')){
+return song.videoId;
+}
+
+try{
+
+const url=new URL(song.url);
+let id='';
+
+if(url.hostname==='youtu.be'){
+id=url.pathname.split('/')[1];
+}
+
+if(['youtube.com','www.youtube.com','m.youtube.com'].includes(url.hostname)){
+id=url.searchParams.get('v')||'';
+}
+
+return /^[A-Za-z0-9_-]{11}$/.test(id||'')?id:'';
+
+}catch{
+return '';
+}
+
+}
+
+function updateMusic(edition){
+
+const song=edition?.articles?.find(
+a=>a.category==='Música'&&
+String(a.id).startsWith('musica-')
+);
+
+if(!song){
+$('musicPlayer').hidden=true;
+$('videoBox').replaceChildren();
+$('videoBox').hidden=true;
+currentSong='';
+return;
+}
+
+$('musicPlayer').hidden=false;
+
+if(currentSong===song.id)return;
+
+currentSong=song.id;
+
+$('songTitle').textContent=song.title;
+$('songSummary').textContent=song.summary;
+
+$('songLink').hidden=!safeUrl(song.url);
+
+if(safeUrl(song.url)){
+$('songLink').href=song.url;
+}
+
+$('artistPhoto').hidden=true;
+$('artistPhoto').removeAttribute('src');
+$('artistCredit').textContent='';
+
+if(typeof song.imageUrl==='string'&&
+song.imageUrl.startsWith('https://')){
+
+$('artistPhoto').src=song.imageUrl;
+$('artistPhoto').hidden=false;
+
+$('artistPhoto').onerror=()=>{
+$('artistPhoto').hidden=true;
+$('artistCredit').textContent='';
+};
+
+$('artistCredit').textContent=song.imageCredit||'';
+
+}
+
+$('videoBox').replaceChildren();
+$('videoBox').hidden=true;
+
+const id=videoId(song);
+
+$('playSong').hidden=!id;
+
+$('playSong').onclick=()=>{
+
+if(!id)return;
+
+const frame=document.createElement('iframe');
+
+frame.src=
+'https://www.youtube-nocookie.com/embed/'
++id+'?autoplay=1&rel=0';
+
+frame.title=song.title;
+
+frame.allow=
+'autoplay; encrypted-media; picture-in-picture; fullscreen';
+
+frame.referrerPolicy='strict-origin-when-cross-origin';
+
+frame.allowFullscreen=true;
+
+$('videoBox').replaceChildren(frame);
+$('videoBox').hidden=false;
+$('playSong').hidden=true;
+
+};
+
+}
+
 function render(){
-let e=editions.find(x=>x.date===$('dates').value);
-$('heading').textContent=cat==='Guardados'?'Artículos guardados':e?cat+' · '+new Date(e.date+'T12:00:00').toLocaleDateString('es-CL',{dateStyle:'full'}):'Sin ediciones publicadas';
+
+let e=editions.find(
+x=>x.date===$('dates').value
+);
+
+updateMusic(e);
+
+$('heading').textContent=
+cat==='Guardados'
+?'Artículos guardados'
+:e
+?cat+' · '+new Date(
+e.date+'T12:00:00'
+).toLocaleDateString('es-CL',{dateStyle:'full'})
+:'Sin ediciones publicadas';
 
 $('nav').replaceChildren(...cats.map(c=>{
+
 let b=document.createElement('button');
+
 b.textContent=c==='Música'?'♫ Música':c;
 b.className=c===cat?'active':'';
-b.onclick=()=>{cat=c;render()};
+
+b.onclick=()=>{
+cat=c;
+render();
+};
+
 return b;
+
 }));
 
 let stories=cat==='Guardados'
-?editions.flatMap(x=>x.articles).filter(a=>fav.includes(a.id))
-:(e?.articles||[]).filter(a=>cat==='Portada'||a.category===cat);
+?editions.flatMap(x=>x.articles)
+.filter(a=>fav.includes(a.id))
+:(e?.articles||[]).filter(
+a=>cat==='Portada'||a.category===cat
+);
+
+if(cat!=='Guardados'){
+stories=stories.filter(
+a=>a.id!==currentSong
+);
+}
 
 $('content').replaceChildren();
 
 if(!stories.length){
-$('content').textContent='No hay artículos disponibles en esta sección.';
+$('content').textContent=
+'No hay artículos adicionales en esta sección.';
 }
 
 for(let a of stories){
+
 let el=document.createElement('article');
 
-for(let [tag,value] of [['small',a.category],['h3',a.title]]){
+for(let [tag,value] of [
+['small',a.category],
+['h3',a.title]
+]){
+
 let n=document.createElement(tag);
 n.textContent=value;
 el.append(n);
+
 }
 
-if(typeof a.imageUrl==='string'&&/^https:\/\//i.test(a.imageUrl)){
+if(typeof a.imageUrl==='string'&&
+a.imageUrl.startsWith('https://')){
+
 let f=document.createElement('figure');
 let im=document.createElement('img');
+
 im.src=a.imageUrl;
 im.alt=a.title;
 im.loading='lazy';
 im.referrerPolicy='no-referrer';
 im.onerror=()=>f.remove();
+
 f.append(im);
+
 if(a.imageCredit){
+
 let cap=document.createElement('figcaption');
 cap.textContent=a.imageCredit;
 f.append(cap);
+
 }
+
 el.append(f);
+
 }
 
 let p=document.createElement('p');
 p.textContent=a.summary;
 el.append(p);
 
-if(/^https?:\/\//.test(a.url)){
+if(safeUrl(a.url)){
+
 let l=document.createElement('a');
+
 l.href=a.url;
 l.target='_blank';
 l.rel='noopener noreferrer';
-l.textContent=a.category==='Música'?'♫ Escuchar o leer · '+(a.source||'Fuente original'):(a.source||'Leer noticia original');
+
+l.textContent=a.source||'Leer publicación original';
+
 el.append(l);
+
 }
 
 let b=document.createElement('button');
+
 b.textContent=fav.includes(a.id)?'★':'☆';
+
 b.onclick=()=>{
-fav=fav.includes(a.id)?fav.filter(x=>x!==a.id):[...fav,a.id];
+
+fav=fav.includes(a.id)
+?fav.filter(x=>x!==a.id)
+:[...fav,a.id];
+
 localStorage.setItem('fav',JSON.stringify(fav));
+
 render();
+
 };
+
 el.append(' ',b);
+
 $('content').append(el);
+
 }
+
 }
 
 $('theme').onclick=()=>{
+
 document.body.classList.toggle('dark');
-localStorage.setItem('dark',document.body.classList.contains('dark')?'1':'0');
+
+localStorage.setItem(
+'dark',
+document.body.classList.contains('dark')?'1':'0'
+);
+
 };
 
-if(localStorage.getItem('dark')==='1')document.body.classList.add('dark');
+if(localStorage.getItem('dark')==='1'){
+document.body.classList.add('dark');
+}
 
-$('saved').onclick=()=>{cat='Guardados';render()};
-$('dates').onchange=()=>{cat='Portada';render()};
+$('saved').onclick=()=>{
+cat='Guardados';
+render();
+};
+
+$('dates').onchange=()=>{
+cat='Portada';
+render();
+};
 
 fetch('editions.json',{cache:'no-cache'})
-.then(r=>{if(!r.ok)throw Error();return r.json()})
+
+.then(r=>{
+if(!r.ok)throw Error();
+return r.json();
+})
+
 .then(x=>{
-editions=x.sort((a,b)=>b.date.localeCompare(a.date));
+
+editions=x.sort(
+(a,b)=>b.date.localeCompare(a.date)
+);
+
 for(let e of editions){
+
 let o=document.createElement('option');
 o.value=e.date;
 o.textContent=e.date;
+
 $('dates').append(o);
+
 }
+
 render();
+
 })
+
 .catch(()=>{
-$('heading').textContent='No se pudo cargar el archivo de ediciones';
-$('content').textContent='Intenta actualizar la página.';
+
+$('heading').textContent=
+'No se pudo cargar el archivo de ediciones';
+
+$('content').textContent=
+'Intenta actualizar la página.';
+
 });
 
 if('serviceWorker'in navigator){
-navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+navigator.serviceWorker.register('sw.js')
+.catch(()=>{});
+
 }
+
 </script>
 </body>
 </html>
