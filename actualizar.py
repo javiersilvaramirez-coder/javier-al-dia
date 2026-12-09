@@ -234,6 +234,24 @@ if not any(a["id"] == id_musica for a in articulos):
         "url": "https://www.youtube.com/results?" + busqueda
     })
 
+# Videos musicales para el reproductor
+
+videos = {
+    "Norah Jones": "lbjZPFBD6JU",
+    "Sade": "4TYv2PhG89A"
+}
+
+for articulo in articulos:
+    if articulo.get("id") == id_musica:
+        video = videos.get(artista)
+
+        if video:
+            articulo["videoId"] = video
+            articulo["url"] = (
+                "https://www.youtube.com/watch?v=" + video
+            )
+            articulo["source"] = "YouTube"
+            
 # Conservar todas las ediciones anteriores
 
 ediciones = [
