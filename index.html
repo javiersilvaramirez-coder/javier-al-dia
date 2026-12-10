@@ -33,81 +33,22 @@ a{color:inherit}
 .active{background:#142b45;color:white}
 footer{text-align:center;font-size:12px;opacity:.7;padding:30px}
 
-#musicPlayer{
-background:#142b45;
-color:white;
-border:1px solid #b79a60;
-border-radius:12px;
-padding:20px;
-margin:20px 0;
-}
-
-.musicLabel{
-color:#d9b56c;
-font-size:12px;
-letter-spacing:3px;
-font-weight:bold;
-}
-
-.musicLayout{
-display:flex;
-align-items:center;
-gap:24px;
-margin-top:12px;
-}
-
-.musicInfo{flex:1;min-width:0}
-.musicInfo h2{margin:8px 0;font-size:26px}
-.musicInfo p{line-height:1.6;color:#e0e5eb}
-.musicInfo a{color:#d9b56c}
-
-#videoBox{
-width:360px;
-max-width:100%;
-flex-shrink:0;
-}
-
-#videoBox iframe{
-width:100%;
-aspect-ratio:16/9;
-min-height:200px;
-border:0;
-border-radius:8px;
-display:block;
-}
-
-#playSong{
-background:#d9b56c;
-color:#142b45;
-font-weight:bold;
-border:0;
-margin:8px 0;
-}
-
-#artistPhoto{
-width:110px;
-height:110px;
-object-fit:cover;
-border-radius:8px;
-}
-
-#artistCredit{
-font-size:11px;
-color:#d9b56c;
-}
-
-#musicPlayer[hidden],
-#artistPhoto[hidden],
-#videoBox[hidden],
-#playSong[hidden]{
-display:none;
-}
+#musicPlayer{background:#142b45;color:white;border:1px solid #b79a60;border-radius:12px;padding:20px;margin:20px 0}
+.musicLabel{color:#d9b56c;font-size:12px;letter-spacing:3px;font-weight:bold}
+#songTitle{margin:10px 0;font-size:24px}
+#videoBox{max-width:560px;aspect-ratio:16/9;background:#0b1a2c;border-radius:8px;overflow:hidden}
+#videoBox iframe{width:100%;height:100%;border:0;display:block}
+.controls{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+#playSong{background:#d9b56c;color:#142b45;font-weight:bold;border:0;min-width:140px}
+#musicPlayer details{margin-top:8px}
+#playlist{list-style:none;padding:0;margin:10px 0 0}
+#playlist button{width:100%;text-align:left;border:0;white-space:normal}
+#playlist button.playing{color:#d9b56c;font-weight:bold}
+#songLink{color:#d9b56c}
 
 @media(max-width:650px){
 #content{grid-template-columns:1fr}
 main{padding:12px}
-.musicLayout{flex-direction:column;align-items:stretch}
-#videoBox{width:100%}
 article:first-child h3{font-size:26px}
 }
 </style>
@@ -131,40 +72,17 @@ article:first-child h3{font-size:26px}
 
 <nav id="nav"></nav>
 
-<section id="musicPlayer" hidden>
-
-<div class="musicLabel">
-♫ LA CANCIÓN DE LA MAÑANA
-</div>
-
-<div class="musicLayout">
-
-<div class="musicInfo">
-
-<img id="artistPhoto" alt="Fotografía del artista" hidden>
-<div id="artistCredit"></div>
-
+<section id="musicPlayer">
+<div class="musicLabel">♫ REPRODUCTOR</div>
 <h2 id="songTitle"></h2>
-<p id="songSummary"></p>
-
-<button id="playSong" hidden>
-▶ Reproducir canción
-</button>
-
-<p>
-<a id="songLink"
-target="_blank"
-rel="noopener noreferrer">
-Escuchar en YouTube
-</a>
-</p>
-
+<div id="videoBox"><div id="ytPlayer"></div></div>
+<div class="controls">
+<button id="prevSong" aria-label="Canción anterior">⏮</button>
+<button id="playSong">▶ Reproducir</button>
+<button id="nextSong" aria-label="Canción siguiente">⏭</button>
 </div>
-
-<div id="videoBox" hidden></div>
-
-</div>
-
+<a id="songLink" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>
+<details><summary>Lista de canciones</summary><ol id="playlist"></ol></details>
 </section>
 
 <h2 id="heading"></h2>
@@ -201,114 +119,92 @@ return false;
 }
 }
 
-function videoId(song){
+const songs=[
+["Rod Stewart", "As Time Goes By", "ihqPIpBF5U0"],
+["Norah Jones", "Come Away With Me", "lbjZPFBD6JU"],
+["Frank Sinatra", "Fly Me to the Moon", "JYuyWrkwpok"],
+["Louis Armstrong", "What a Wonderful World", "VqhCQZaH4Vs"],
+["Ella Fitzgerald", "Dream a Little Dream of Me", "OAVZuSoP8dk"],
+["Sade", "Smooth Operator", "4TYv2PhG89A"],
+["João Gilberto", "Chega de Saudade", "Y0a0QuLEC8A"],
+["Stevie Wonder", "Isn't She Lovely", "7YGc6RMOYF8"],
+["The Carpenters", "Close to You", "M268Csnue9I"],
+["Billy Joel", "Just the Way You Are", "4SNrHXOpaSQ"],
+["Claude Debussy", "Clair de Lune", "-Bxpm0EmOMU"],
+["Marvin Gaye", "What's Going On", "ApthDWoPMFQ"],
+["George Michael", "Careless Whisper", "izGwDsrQ1eQ"],
+["Édith Piaf", "La Vie en rose", "sDS5-gMj8hw"],
+["Nat King Cole", "Unforgettable", "UvTnTXKl69Q"],
+["Antonio Carlos Jobim", "Wave", "JGqzKmp_5Bg"],
+["Elton John", "Your Song", "FT3D1Cu6g10"],
+["Ludovico Einaudi", "Nuvole Bianche", "sR2W2scFS4Y"]
+];
 
-if(/^[A-Za-z0-9_-]{11}$/.test(song.videoId||'')){
-return song.videoId;
+let track=0, player=null, ready=false, started=false;
+const songName=s=>s[0]+' — '+s[1];
+
+function showSong(){
+const s=songs[track];
+$('songTitle').textContent=songName(s);
+$('songLink').href='https://www.youtube.com/watch?v='+s[2];
+[...$('playlist').querySelectorAll('button')].forEach((b,i)=>
+b.classList.toggle('playing',i===track));
 }
 
-try{
-
-const url=new URL(song.url);
-let id='';
-
-if(url.hostname==='youtu.be'){
-id=url.pathname.split('/')[1];
+function loadSong(i,play){
+track=(i+songs.length)%songs.length;
+if(play)started=true;
+showSong();
+if(!ready)return;
+if(play)player.loadVideoById(songs[track][2]);
+else player.cueVideoById(songs[track][2]);
 }
 
-if(['youtube.com','www.youtube.com','m.youtube.com'].includes(url.hostname)){
-id=url.searchParams.get('v')||'';
-}
+$('playlist').replaceChildren(...songs.map((s,i)=>{
+const li=document.createElement('li');
+const b=document.createElement('button');
+b.textContent=(i+1)+'. '+songName(s);
+b.onclick=()=>loadSong(i,true);
+li.append(b);
+return li;
+}));
 
-return /^[A-Za-z0-9_-]{11}$/.test(id||'')?id:'';
-
-}catch{
-return '';
-}
-
-}
-
-function updateMusic(edition){
-
-const song=edition?.articles?.find(
-a=>a.category==='Música'&&
-String(a.id).startsWith('musica-')
-);
-
-if(!song){
-$('musicPlayer').hidden=true;
-$('videoBox').replaceChildren();
-$('videoBox').hidden=true;
-currentSong='';
-return;
-}
-
-$('musicPlayer').hidden=false;
-
-if(currentSong===song.id)return;
-
-currentSong=song.id;
-
-$('songTitle').textContent=song.title;
-$('songSummary').textContent=song.summary;
-
-$('songLink').hidden=!safeUrl(song.url);
-
-if(safeUrl(song.url)){
-$('songLink').href=song.url;
-}
-
-$('artistPhoto').hidden=true;
-$('artistPhoto').removeAttribute('src');
-$('artistCredit').textContent='';
-
-if(typeof song.imageUrl==='string'&&
-song.imageUrl.startsWith('https://')){
-
-$('artistPhoto').src=song.imageUrl;
-$('artistPhoto').hidden=false;
-
-$('artistPhoto').onerror=()=>{
-$('artistPhoto').hidden=true;
-$('artistCredit').textContent='';
-};
-
-$('artistCredit').textContent=song.imageCredit||'';
-
-}
-
-$('videoBox').replaceChildren();
-$('videoBox').hidden=true;
-
-const id=videoId(song);
-
-$('playSong').hidden=!id;
-
+$('prevSong').onclick=()=>loadSong(track-1,true);
+$('nextSong').onclick=()=>loadSong(track+1,true);
 $('playSong').onclick=()=>{
-
-if(!id)return;
-
-const frame=document.createElement('iframe');
-
-frame.src=
-'https://www.youtube-nocookie.com/embed/'
-+id+'?autoplay=1&rel=0';
-
-frame.title=song.title;
-
-frame.allow=
-'autoplay; encrypted-media; picture-in-picture; fullscreen';
-
-frame.referrerPolicy='strict-origin-when-cross-origin';
-
-frame.allowFullscreen=true;
-
-$('videoBox').replaceChildren(frame);
-$('videoBox').hidden=false;
-$('playSong').hidden=true;
-
+if(!ready){window.open($('songLink').href,'_blank','noopener');return;}
+started=true;
+if(player.getPlayerState()===1)player.pauseVideo();
+else player.playVideo();
 };
 
+window.onYouTubeIframeAPIReady=()=>{
+player=new YT.Player('ytPlayer',{
+host:'https://www.youtube-nocookie.com',
+videoId:songs[track][2],
+playerVars:{rel:0,playsinline:1},
+events:{
+onReady:()=>{ready=true;loadSong(track,false);},
+onStateChange:e=>{
+$('playSong').textContent=e.data===1?'⏸ Pausar':'▶ Reproducir';
+if(e.data===0)loadSong(track+1,true);
+},
+onError:()=>{if(started)loadSong(track+1,true);}
+}
+});
+};
+
+const api=document.createElement('script');
+api.src='https://www.youtube.com/iframe_api';
+document.head.append(api);
+
+// La canción recomendada de la edición elegida
+function updateMusic(edition){
+const song=edition?.articles?.find(a=>String(a.id).startsWith('musica-'));
+currentSong=song?song.id:'';
+const i=songs.findIndex(s=>song&&songName(s)===song.title);
+if(!started&&i>=0&&i!==track)loadSong(i,false);
+else showSong();
 }
 
 function render(){
@@ -405,9 +301,11 @@ el.append(f);
 
 }
 
+if(a.summary&&!/^(Titular recopilado|Noticia reciente de)/.test(a.summary)){
 let p=document.createElement('p');
 p.textContent=a.summary;
 el.append(p);
+}
 
 if(safeUrl(a.url)){
 

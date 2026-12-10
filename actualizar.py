@@ -2,6 +2,7 @@
 import json
 import hashlib
 import re
+import unicodedata
 import html
 import urllib.request
 import urllib.parse
@@ -48,6 +49,48 @@ secciones = {
     ]
 }
 
+MAXIMO_POR_SECCION = 8
+
+LUGARES_ATACAMA = (
+    "atacama", "copiapo", "vallenar", "huasco", "caldera", "chanaral",
+    "tierra amarilla", "freirina", "alto del carmen", "diego de almagro"
+)
+
+def sin_tildes(texto):
+    return "".join(
+        c for c in unicodedata.normalize("NFD", texto.lower())
+        if unicodedata.category(c) != "Mn"
+    )
+
+def palabras(titulo):
+    return {p for p in re.findall(r"[a-z0-9]+", sin_tildes(titulo)) if len(p) > 3}
+
+def parecidos(a, b):
+    comunes = len(a & b)
+    return comunes >= 3 and comunes / min(len(a), len(b)) >= 0.5
+
+def limpiar(lista):
+    """Quita repetidas y ajenas a Atacama, y limita cada seccion."""
+    resultado, vistas, cuenta = [], [], {}
+    for a in lista:
+        if str(a.get("id", "")).startswith("musica-"):
+            resultado.append(a)
+            continue
+        categoria = a["category"]
+        if categoria == "Atacama" and not any(
+            lugar in sin_tildes(a["title"]) for lugar in LUGARES_ATACAMA
+        ):
+            continue
+        claves = palabras(a["title"])
+        if cuenta.get(categoria, 0) >= MAXIMO_POR_SECCION:
+            continue
+        if any(parecidos(claves, otras) for otras in vistas):
+            continue
+        vistas.append(claves)
+        cuenta[categoria] = cuenta.get(categoria, 0) + 1
+        resultado.append(a)
+    return resultado
+
 archivo = Path("editions.json")
 
 ediciones = json.loads(
@@ -63,6 +106,7 @@ anterior = next(
 )
 
 articulos = list(anterior["articles"])
+previos = len(articulos)
 
 def normalizar(texto):
     return re.sub(r"\W+", "", texto.lower())
@@ -150,11 +194,7 @@ for categoria, consultas in secciones.items():
                     "id": identificador,
                     "category": categoria,
                     "title": titulo,
-                    "summary": (
-                        "Noticia reciente de " + fuente +
-                        ". Consulta la publicación para conocer "
-                        "los detalles completos."
-                    ),
+                    "summary": "",
                     "source": fuente,
                     "url": enlace
                 })
@@ -237,8 +277,24 @@ if not any(a["id"] == id_musica for a in articulos):
 # Videos musicales para el reproductor
 
 videos = {
+    "Rod Stewart": "ihqPIpBF5U0",
     "Norah Jones": "lbjZPFBD6JU",
-    "Sade": "4TYv2PhG89A"
+    "Frank Sinatra": "JYuyWrkwpok",
+    "Louis Armstrong": "VqhCQZaH4Vs",
+    "Ella Fitzgerald": "OAVZuSoP8dk",
+    "Sade": "4TYv2PhG89A",
+    "João Gilberto": "Y0a0QuLEC8A",
+    "Stevie Wonder": "7YGc6RMOYF8",
+    "The Carpenters": "M268Csnue9I",
+    "Billy Joel": "4SNrHXOpaSQ",
+    "Claude Debussy": "-Bxpm0EmOMU",
+    "Marvin Gaye": "ApthDWoPMFQ",
+    "George Michael": "izGwDsrQ1eQ",
+    "Édith Piaf": "sDS5-gMj8hw",
+    "Nat King Cole": "UvTnTXKl69Q",
+    "Antonio Carlos Jobim": "JGqzKmp_5Bg",
+    "Elton John": "FT3D1Cu6g10",
+    "Ludovico Einaudi": "sR2W2scFS4Y"
 }
 
 for articulo in articulos:
@@ -252,12 +308,18 @@ for articulo in articulos:
             )
             articulo["source"] = "YouTube"
             
+# Ordenar lo nuevo primero y limpiar
+articulos = limpiar(articulos[previos:] + articulos[:previos])
+
 # Conservar todas las ediciones anteriores
 
 ediciones = [
     e for e in ediciones
     if e.get("date") != fecha
 ]
+
+for e in ediciones:
+    e["articles"] = limpiar(e["articles"])
 
 ediciones.append({
     "date": fecha,
