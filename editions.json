@@ -1,5 +1,315 @@
 [
   {
+    "date": "2026-12-13",
+    "articles": [
+      {
+        "id": "9592b1b1325eb7d59036",
+        "category": "Atacama",
+        "title": "Actividad sísmica moderada en la Región de Atacama: sismo de 3.2 grados se registra cerca de Vallenar",
+        "summary": "",
+        "source": "Enfoque Digital TV",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ01DM3A1N283YWNnd1FLTmpDelU0a0FPb2hUSlBRUkpKaDltTVA4SmpFeEVCZkl2UV8zd2FfbkZfblVYVGtKczdvLWJhUUhSMWZ4SFhYc01SNUkyT3FYWUZXQVRRUEpnNGlKQ0tjRlQwX2xwQ01ZaXppSi01NDFwRkRqY0VBQ1Q3YUpHMzZGcWJGcjZVX24wQ1R4eHRoNWp6OTN5NkdfRHd1cHU5R21ybzQ1ZGl4TV92Q29qZTQxS0RPZ20wbEE?oc=5"
+      },
+      {
+        "id": "2fb1871c9f65296bd2eb",
+        "category": "Atacama",
+        "title": "Nueva ruta de buses conectará Catamarca con Copiapó, Vallenar y La Serena",
+        "summary": "",
+        "source": "La Serena Online",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzhMNmlVa1JfNm1ud3BRdWFmY3IyaU81c1prb3pZNDlPX1hJdC12c1R4NUUyMURWZEdWdVhUaGN2dS1zdXJaN3Zxb2xYZnVYUGhjMGlVYklZMFFEZjg1ZktvYnh2T19yVFRYZENrN1Z3ZUZfVzd5OU84SE0yNzJaQ21fWmpETm1PQzhiRUdPMWNBWDhPM04ya2E2MWpaT0NxbENvYkR2Y1hybmVwd2Jj?oc=5"
+      },
+      {
+        "id": "a9d25f9111b3b4b0df3b",
+        "category": "Atacama",
+        "title": "Santo Tomás Copiapó traslada sus dependencias a calle Atacama 550",
+        "summary": "",
+        "source": "Tierramarillano",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWttV3Z6Z29VaXJ2MFhQVUhVbHFsSE5hUTJaRXNXNEFOelBnSnBCMDkxb1ZXSmtnY3JaS2hjMll6eGxuTEIxcmwyT0FQdlowd3RDQjZCcFBHdHY3R2xrcHBYXzk5V0p3bnE1Nl9TQVNuOHJFa0hiaWVfYU9PanhrbDdyRjI4ZEloOV9Pc19kTGlJU0xVam1wUFJZOEc2VzRpNkhFTDA2TQ?oc=5"
+      },
+      {
+        "id": "931dba2b12bfe058db96",
+        "category": "Atacama",
+        "title": "[ACTUALIZACIÓN] Incendio en población Juan Pablo II de Copiapó destruyó dos viviendas y dejó cuatro damnificados",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQy1hWkdsbmhEckRuUzVUbF9qUUxBR3otcDZITmNhTnQ3WHowUVRIM2dPSWMtY0MxTzF0T0V6Z2JSSkZ5WG9oU2t4SXRlUFVoR2liSnFxUW1lbGZMeFRDd0RWeGtFdnhybXZXN0RZcmw2ZkFldkRVZU1ETE84UFNCY3BiVTdOeUhFdDBiWjZqZktPNXpMUWxlVUxwNDVJOHhiZ2ZVTEg1ZC1tT25xZUJXX3pCNUlWNTZuU1RJTEFLQlZXZjlWWkxYek9HTkFWQkpyTXBuTU5EUXN1RlFzNkxxRC1uYmJOR2k0?oc=5"
+      },
+      {
+        "id": "7515e52cdc7a62884eb5",
+        "category": "Atacama",
+        "title": "Copiapó: Voces de Atacama reúne a generaciones en escena",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcm1qdTZOM2hHeXNJUmtLRFFIRVRMa3JxVkM1b1VwNGpfcHBaY3EtcmZ1RFk5TG14QVdvNlJuaUdhem9pRG05S2phOS00NHlPMjBjbk1sQUt0NmM4WElGUDlyUWw4WFVfU1lyYzZGSmFXSExnMDNzOHlGLVZYUWloZjRpdDQ2Um9uUjEw?oc=5"
+      },
+      {
+        "id": "aa612427612c77d2ea37",
+        "category": "Chile",
+        "title": "Voluntad para Chile: ¿Nace la nueva izquierda de la nueva izquierda?",
+        "summary": "",
+        "source": "https://estapasando.cl/",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWw0YUdYUUhqWHFLdXV6NjRBUHRndW1oU2dkSi1VbWx3Qk9rZ0NNcTVHNE1PZUNJcHY1QVkzcUJjcEFxYmU5RjNyREtCQjdxMS02S01rTVRNeTFheWJLMlFNdG5Bb1Z0TFEzbTNnRm12NHdEVXZlNG5qSjVKMGVELV9kWTY?oc=5"
+      },
+      {
+        "id": "90fdfcef73d73bd28610",
+        "category": "Chile",
+        "title": "El futuro de la IA y las prioridades de la política pública",
+        "summary": "",
+        "source": "La Tercera",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzRGNWxsRUg4eDA2VWxMWE9Od1R1c2l3aEdueUNQWGRWY2pyZHJqM0owbFdjVWxGUDRxcHczOEZOanN0ZjBmcnNPbXozZTJwUUQ1UklNYXY0WXhmbzJGTnVSUTdVeDk5LVFmV1U1Wnp2aDM0VlhVYklpNHFPTWZtaUNUclVoZkM2a08tVXU4cnJCMmtwTFoxX0ZKNThibzhQSEJqZdIBxgFBVV95cUxOekMyZXJqNzlxYkxUZ0JKOUdNMXVIVjRGTkZfUmw3ZEtYLVB5aW9YUUpURnhmRVFPNkxWM0pqdWJqSHp1dkxHc09rQzRGeFNJNDktSnJsaFRJSXVycEZ5bFpSZ0R6d1B5M2dTd0NELVJ3QzhxUGJzMzBKNXAtRV9CcWItelhJSjdnaGp0RDRVVFNHOG1lb1JyYWh1NHNUejhwbnlEcHMyYmNVYndlc3BSTk1GSmdtSVY3YVFOM0lLd1FjMlRiMlE?oc=5"
+      },
+      {
+        "id": "a51a943c505726eab044",
+        "category": "Chile",
+        "title": "Chile ante las grandes potencias: soberanía, autonomía y política exterior",
+        "summary": "",
+        "source": "Diario Constitucional",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMUxfNHhaN1B1aDZWNFZHUzFodVdSaUhkVDVXZXhoQUFwMEtORmZaaDN0ajJuaVZUSlJMa2VXOGZ0X3FfaVFqVGc5Y0tvWU5HV0lzUTNlbTgzQ09fU0tqMWV3ZEJfb2lHRVlHQzRFUGU3bUE2Um5MTENka3VqWFowd2JCTlQySFNPeFdGZGQxRk04TlVKRUJWQW10YlhxTTNKQzhrVC1Db0JEZ2wyRFViTmpLcnQ2VjdwYmQxdnZnOG1GYU1wckE?oc=5"
+      },
+      {
+        "id": "403e32b6138321877512",
+        "category": "Chile",
+        "title": "Estudio de la U. de Chile advierte sobre los ajustes requeridos para el adecuado traspaso de Gendarmería a Seguridad",
+        "summary": "",
+        "source": "La Tercera",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX2tyRm5tcDlqS1RlV0RSSzM1NnZKQnQzdjVKbXdWY2syY2lZQ2pNMUtIcVZ3WXc0U296cjNsZHA3dnBYWUh4bkFpdE1MajFWeFVIVFdjUzd4THVSdGg3Q1pLUHlyZjVNT1NkT0pEcm5GSU9xYVFwRXd2ZUFKX1lyNDZ6ZkZmZkppTklNbXdXRXdUMlZtQnZzVEd5NmJoYm1NUDdBZkI1S0RaV3Q1elUtMFhHQl9YNHdlM2ZjNDVPTklYTkl5TjdIQXhOZnJfU2xMaENPQS1xQTdkYmZ4S25MSmJhQmExQzExRnF2cHFLRlDSAZICQVVfeXFMTTVEdGlreTRrY1FNeWhSNjJwT2dzVERnZkc4WUhRMkxpb19CSE9ERXZVc1NidWIzZ2VrUG5JRTV0bVhtZzg0cXVOV05Zb2p5Z1JZSmdfR0Rsc182dXBiRkVJQllFX0FwM2JMVHZTSDlDcTRya0JQZjhZc0RYNzZWcGZBRG5lclNuLXNrMGZxVEYwS2dIYk5SdmE0WUhuUGxncEtGcGVfWVpuZW9VQUh1Wjk5eEdseVJZc3U0SlNidC1FVGxrRTluNUpsbGViZWRCeW1LNTh2TDBQNkxPSEI2SmU4aXYxZms1c0NLaW5rZ2RlbHNNZ2FDTWpIUmhwR24tdVhSOEpMdFZIUkhPZi1lS2VnQQ?oc=5"
+      },
+      {
+        "id": "fa6b79ff802b4f682252",
+        "category": "Chile",
+        "title": "Para tener en cuenta: las medidas de seguridad para final de Copa Chile entre Colo Colo y La U",
+        "summary": "",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMGdfTExWRm1JaVlQWmpCNENMaFprZE9XbEU1UVcwbllhN19iZVYxY0prMGtpWEJwZks3WWRtOVJuNGpUTEI5WGUyTW0zT3IwRS1oa2prM0xKTmNQM2w2enZFemU1dDdDNmtWUnM5SllBNmR3MExiSlZWcmxDQzN0OUdkTDI4NlpTaWJkd0VKWnQxUHItMHZpckM4aEFyRnBlcHgweWZjYlZxbkRFSVVKcHNFb2sxcUZQdTE4Z2UyS09fWjBRSkp4WHM3UWo1dWk4dHdrd2VKZ3pjZURhNXJqUmo5TVRhWnY2TmZoN0JuNGxLd2hnSk1FRlhXaWRtcXpsRWY1LXVQVQ?oc=5"
+      },
+      {
+        "id": "856edb5a3a351d6344bd",
+        "category": "Chile",
+        "title": "Operativo de seguridad ya deja 9 detenidos en la previa al Superclásico por la final de la Copa Chile 2026",
+        "summary": "",
+        "source": "ADN Radio",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX0Vqd0EyNlN1U2VUWlF6N05IQ2RCcHNERmdaZm9Ka0oxb0lEZThVdGlOdU5pVlYzdTNsSnB0N1UzMnZ1Wm1tTTJxdXhRVzZGNFhUSXBKUkd1cS1MeGJjVzItRE1kSFRKbklkRTYwaGxXalBKaWFPTldHVXJDaWZNSlRMYUpfSUhQb3lzdzBzbWRJei14eW9hZmJhVUNMMXhvcUoyX05Fb1N1RU5xdm42dE9MLW1uT1JQTEZjemdPS05BYzR5M1FUNnZCeDN1N0RwelFFRmswU1ZjQdIB7gFBVV95cUxQUmxUQlp6STZXb1F1YTZFeVhwUlJVTHZqQnFEQ0t5dFdnZ09jTEFRWnVtOTNpVWFwMF9TQzRtN2Vib2NGdXBERGJwZEgxT1FORGJwdTNtc1hIaTZ5RWZhXzVRVk5jU1lLaWxLcDhHUG1KRk85Ujktb2lLNDM1MmdNaWVxXzktTE90NjJIcG5OVjJQX3RtQ1FQU3JURDhUeDNPM3ByMGZGUjhsV3hpSEV0dDhMcGVvbFJvQlhqanlVY1Vua1BsUFVkZUtOSXhoZzhIakdzWkQtU29NZFY2LVhBQ2NHS0tjSk9oaWFtQjl3?oc=5"
+      },
+      {
+        "id": "33c62235c90cb7e348e1",
+        "category": "Chile",
+        "title": "La salud de las encías ¿puede afectar también la salud del corazón?",
+        "summary": "",
+        "source": "La Tercera",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHlhNGdSOWxvSk5femJpR3pLZVlMaDhPSGNjS2ZGd3hWRzBpX0REamVoT3UtUlRNaWl1SGtUYUF4VlBvbllldFZtR1F3dmdSTjRVNVg4alc2dFg1NjhpbmxYSUlaa2xSZzJmYndwMkxXZWJhcDVCQjBUcXYtelR6d1Y4czVSaTBiWEZBTWQzZW5fX2EyY3RsWWRNeVpYVkhqYTljRXRlZDdfSlVNSlHSAc8BQVVfeXFMTi11MjZ1SmFsS0pFcnZTamdaUnFSMDRYa2pfNnE1QjhFQ1lEVF9FbUhySi1hVkN0TEdVc3liQXJxWUxZUnJDTTF4c1h2T2UybWxIcmJoQ2doWFEzZko0X0ZSZUVfdXNXSzZvam1ydHhUbU5LN1F1ellnU09Uc3Vmak92WVNnN2Y5Mi1nWmtMd09NZkhlaC10VkZiaVA4NHBVZU1VaG9qM1M0OWlJRW9MUGpINTVtc3V2Zmt0VUFHSFlEVWNLbkNyWHBwN3dnSnVB?oc=5"
+      },
+      {
+        "id": "67333ec3e352b7397e4a",
+        "category": "Chile",
+        "title": "Minsal anuncia medidas sanitarias en Chile debido a peligroso virus",
+        "summary": "",
+        "source": "Radio Pudahuel",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGFncWsxSUMxRzdJaGVFSGlyNncwUGZEOE00dFRHc2JhRUdTbTJDcm1rRGtkNk1OLUlGZU1PdDZLR2pyY2pha2xxYmtyUVJKZURpeVhjdG5XbTU1Qy1ZUV9LN1JxZTBHcnBQQjd2eDY1Vjl5STVVdW9XTkJQZWVraE14RW1fYzN1Y2RDNWlEM3Z0WGFIREx0QjFtM2EtcHFoMGFtaHJZZExkLWpsZmfSAbMBQVVfeXFMUGxHRUlNOUtpM1FEUnpiallXZ216NVo2V2lqaWl2cVRmSDF1Vl9UYm41Tzd4VFl0Q0RtcTEydmQ4UW9sNlBhTkQ2MVM3NUNGdFcwcHVyVG1hSXF3Qm5qcno1U2twU055d19oc2VMSHFZR1dTTDhvR19JR2Z2LXhKS0pnaGY4RERCNXlRUTJfVFpLRjJaT0FRSk9tZkI5NmxQb1F6eGkzWE14UlFBYzRrb1RacWc?oc=5"
+      },
+      {
+        "id": "4245d2cff28dba1ba1fa",
+        "category": "Economía",
+        "title": "Nicolás Grau cuestiona reformas de Kast y advierte deterioro fiscal hacia 2030",
+        "summary": "",
+        "source": "Puranoticia.cl",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlocjFVR3lUWFhRM0N2dGNDUTlwRVRNUEVXeTNSS1lleU0zc1kzVlRad05TbmQ1cDZMZWpDazhIUVdqN0ktYjF3LTlyb0JRaml0NTZDSE1kUnp6LVd4TjVLelNKOEFUR05jdDZwenBHY0ItWXA3VjRuanA1VVFjTllHTU5fcEN1N0lzOWVoZndWb1NLMWlmR2xCUTA2LW1mRDNrYkdfWF9Hdy0xcmc?oc=5"
+      },
+      {
+        "id": "aa62ebb28a14ca754c12",
+        "category": "Economía",
+        "title": "Las tensiones con Chile generan incertidumbre para los proyectos mineros de San Juan que necesitan entre 50 y 70 años de estabilidad",
+        "summary": "",
+        "source": "Minería & Desarrollo",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNX003OUVNWWwxbDVJOWNGZW9RY1pEUWNobkl5Q0c5S01UWFAyVmdlZE9ZOGJOeVFYWXdrWmdYUG9laktCTC0tdGNKbm5nMFFGTnR4NmpnWHZJcS1OZ2JnS2lhQ0tJVWUtdVhDUlB2RnBldFE3VEJ4ckY5c2F6TXpDUUtKTHF3Q3pEMVBXYWZEZ3dCaTkxaml3SkFoRmlwcGJUZG0yTWt5SVZlTHFsZExMbTlSM0Zucng1WW9CQXlLLTVweGhPank3OWJETm95b3A1bGw1ZnZsUTVBUlRPYTUwclFmVDY3aDlHb0RxbTJkNUtDNEhWa29QRU1PcDdRT1lYTldha01saHAtQmJ4SFVNanNqQWYwNmVsWkIyZlExby10OFHSAaMCQVVfeXFMTV9NNzlFTVlsMWw1STljRmVvUWNaRFFjaG5JeUNHOUtNVFhQMlZnZWRPWThiTnlRWFl3a1pnWFBvZWpLQkwtLXRjSm5uZzBRRk50eDZqZ1h2SXEtTmdiZ0tpYUNLSVVlLXVYQ1JQdkZwZXRRN1RCeHJGOXNhek16Q1FLSkxxd0N6RDFQV2FmRGd3Qmk5MWppd0pBaEZpcHBiVGRtMk1reUlWZUxxbGRMTG05UjNGbnJ4NVlvQkF5Sy01cHhoT2p5NzliRE5veW9wNWxsNWZ2bFE1QVJUT2E1MHJRZlQ2N2g5R29EcW0yZDVLQzRIVmtvUEVNT3A3UU9ZWE5XYWtNbGhwLUJieEhVTWpzakFmMDZlbFpCMmZRMW8tdDhR?oc=5"
+      },
+      {
+        "id": "0f881bf253965c9f3b8d",
+        "category": "Economía",
+        "title": "México encabeza capacitación de nueve países para atraer inversiones turísticas",
+        "summary": "",
+        "source": "Gob MX",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWUhhSXRxQ1RPWlpvY2dFd3BORk1od1p5QTJ5ci1XOHpyQ2JXelc1bW9nNG5yUEV3dHZIaEZVZjAzWmxFVXBtRjJVWUFNc00xWmsyWGJtM3pjdzh2WjBSSnZoSy1EOC13N1p6dXFnMVlfNFdWQ2pVTE1mWG56ZjR4eHlycjROcTlTTVdwN3ZRejNVWmV5em1QWTBnQVZFVjRTa1FWTEFuV1NiaFZ1cjRhQTEtZEpwZWdva0EyUHZneUo0dw?oc=5"
+      },
+      {
+        "id": "263027b789ed416c1ca0",
+        "category": "Minería",
+        "title": "Huasco pide destrabar inversión: desempleo llega a 12,1%",
+        "summary": "",
+        "source": "Chile País Minero",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVAxdS01SUZiU1lNOHhYajVSQ1U5bWpuRmQ0QmhDaXFrZUVpM0R5cXZoRUhqR0h2cThaOWM4WVlOa29HbkNBeVNYcjE5UmotY0ZKd291b0oxeUhyQXFTVkdCdTJmSmlXV2I2NzF3YmkwekJHaVVodXZqLW9jVHdoTVd0R01KU1BOZ2c?oc=5"
+      },
+      {
+        "id": "cfc32867f78031df0974",
+        "category": "Minería",
+        "title": "Gobierno sostiene que existen condiciones económicas para corredor bioceánico entre Chile y Argentina",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYzJ6SzdweHhEY1ZleUpNVzN3SHVWSXlDeG1tZlB3Q3N5ZmJWZ09CXzVVU2hXdGZ3N3Y0MVgyOVJRd25yTDFiWlo0akkzNlBGVmlURUpYSHlyYWVPekw5SHBBSkpsLUFoSnA2b1M5VHJoSzlGSHR1SDZpX2Z1N1BlMkd4TG52eF81NXJuLVFGMXJyclhSZkRpNnhwNUc4RDktaEg3Z1l1V2pSS1ZiZW5VWWpzMldKU3MtNU9HU3RwY3U1SjFxSm9nRjFVXzV6dEZYdE0tOWdQT2FrZkMt?oc=5"
+      },
+      {
+        "id": "7b88a7aabb95cb8d3800",
+        "category": "Minería",
+        "title": "Minería argentina abre nuevas oportunidades para puertos chilenos",
+        "summary": "",
+        "source": "NOSTÁLGICA cl",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3lPNHRSY1ZHUmhBb1NTZUU4dktFMm5xZEluY0tDU2plNnlDalYtSkxXa25weFhXVjAxN0R1WEFoNEJLT05GdmVWdkM3cUpKVkRPOUhZMXJRZ184V1Ayak15cG5SbTVHZ0J5NWNZNzR6QUdlQjk3Z0V5U3VIaXZVYnZaeVFWQ041MVJZeXlqc3Y4anZWMG84?oc=5"
+      },
+      {
+        "id": "a97c8c097412e82c3af8",
+        "category": "Fiscalización",
+        "title": "Aplicaciones como Uber, DiDi y Cabify tendrán nuevas exigencias: Conoce los cambios que trae el reglamento aprobado por Contraloría",
+        "summary": "",
+        "source": "Mi Radio",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdUxhQzVQb010MEFCUUxNdnVpa21WRUZnSzNLaWxidmMxOW1hemU0dk5IRlo1UERmVDBiaG9wcjBEVnBCQVVQV1ZrcTR0cDgxblduWi0wQ25NSmR4REZob2ZzMTZqbGdpMW1tVjJGWFptN2tXQnVpYVVzSnBVRmkyc1JoRlY3MU5vRFhvMHg5YVcyR0h3aGJNdGI5b3Zoa19EVHJkcE9NVVBBUTJ3RUVqQXJzTUJiaTBLOFo2MTI2UC1sTFFUQmRCRHpKYVRrNzY4MFJXbWxURzVSYlBKSWdldVUzcko3aTlTczYxMW40cURXVXV4cG5LbTRn?oc=5"
+      },
+      {
+        "id": "ab8f50140e070ea5f9ae",
+        "category": "Fiscalización",
+        "title": "Gobernar con ideología desprotege a las mujeres: el costo social del Presupuesto 2027",
+        "summary": "",
+        "source": "Crónica Digital",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSm55V3JCRnRSMVR1RDB3azBmMXZZMkZhbjY3UDZCV0k1LTN0b2dNeXo0NDBGTm1ZYzRuWWJBWG9LRDZDVEtsaHpPajhYNEp1V3BnREw0VGlGRnc3eVAyUTdmUDhRNzdCRnIyZ2NSS1R3UGRJNzcxZlZ2OFFUeTBaRXFzZWtfZ2YtSGJOa0JOQnF5UF8tYm0zaXNWNkxSbzU5eGFnWXdwcG5uU25PN0hULVJMLXRWVUlsb3VfVA?oc=5"
+      },
+      {
+        "id": "b290325bbf0ee11d9f4f",
+        "category": "Fiscalización",
+        "title": "Carlos Pizarro propone un régimen de bienes comunes frente a la propiedad excluyente en Chile",
+        "summary": "",
+        "source": "veredictum.cl",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdG5rUzZBN0RaelpRc0FSTVBQWUx3Uklrc3czVUJJYmxJb3ZneWNaSm9YdDFydFFPellwX0pZSUg2T01CbUltbVRoS01lQlR1UFNkUzhVWGsxN01oNURreGl0Q1p3YVpxRUo2OEVOamRpWkFiamxCdVNCaUVzbkhxMXV3Q0hSOFJid0dlZnFIMWIteENiUDVKVUdtUUt6YUxIRVNsdFEtUFpMcm03RGpPV1Q0cFFJcEk?oc=5"
+      },
+      {
+        "id": "64800d6aa3d14fcced5f",
+        "category": "Fiscalización",
+        "title": "\"Son funcionarios claves\": Diputado Videla denuncia despidos de fiscalizadores de Sernageomin tras muertes en faenas mineras",
+        "summary": "",
+        "source": "ContrapoderChile.cl",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbDNFTHBLZ0lmMV9VQThubGFKM29rZlZxX0c0WnVsaTB3Uk13Y2c5bHhlRTBZeXRMaEZMaC1xWXZCcWxRV1NBdW4yd3FlcDJ5Umh0SVVJOEFoUkxEc1V0WnhUdDZNM0RsTnhlbmRkRWZtRUhFeWE5eGJ0Tms5R2xfbFNnRlRBVXFHeFNHeEN0WUZwaG5yc0R5eXpiX2ZsVWw2eVUxNzM3cFRVSS1mWFlEWFloTXZUenliN1VzbkViNGYxbmN2MjlUSkJDMjg5VEZHbjhUTkJ2VmRuT0lodVhVTnBlcDQ?oc=5"
+      },
+      {
+        "id": "3b4d5c7fda4adac3c83b",
+        "category": "Mundo",
+        "title": "Ministro de Defensa refuerza presencia de Chile en la Antártica profunda con visita al Glaciar Unión.",
+        "summary": "",
+        "source": "OvejeroNoticias",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWHVHZFZyLURRRGlKNnhQV0Rlal94UGxGRXg1bXE3M0pnS085ek9OQVRSVTFYRTNxVTRCeVI3NEdJNlpNWnhMa0NBblhVdVpOSGVqdWZzN1JSeVZPaDUyNkhrdkptckhwVDBjWjJaQ2p4b19EaTJBcmxNLWFMSC0xajBIRE41UUVmYzFCRFRzaV9icWZ1Zi1BOWlIdkN0dGd3RW94NmpEdUthWkd4TmJOSXMxbDFJLXZ4NWxHQnNLaU9HbFo1VmhkVlF0cXR5ZnEtVVlhNmdMdw?oc=5"
+      },
+      {
+        "id": "259ce35a6b108b3dae89",
+        "category": "Mundo",
+        "title": "Arrau evita profundizar en sus dichos sobre los años 80: “Dejémoselo a los historiadores”",
+        "summary": "",
+        "source": "El Diario Santiago",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEZZV2VKTlA1VWlPZ3hCcWpKWHBwb1Fybi1kOXUwLXVlaEkzbENsV21IX3VEajMyOVBYZXR5MHdRbkFLYWxsMGc4dm9PVkdFZ2dhLVFaRlJkYTFYZVJ6Unhwb2dnSU9hT1FNaVltUk10Ty1NQ1dHNk9Dd1U4aHZCR0o5SVpUcTlaeUxqRDM1VQ?oc=5"
+      },
+      {
+        "id": "88b6945f88a221d4a67b",
+        "category": "Mundo",
+        "title": "Vídeo. Últimas noticias | 13 diciembre 2026 - Tarde",
+        "summary": "",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUTFreW54bjlJcXlPR0l2ME81ODREUl8tdnJha29aRTZxbjA0QTZxc2ZQN2J2bVhPbWFXQV8xTDh4Wm9qeFhIUXdOOFFici10U3NHN0EtVjRUUUYtUFh5U3E0WGVPcFNKcnhaU3Z1cHFXb1llekIxVHA0ZjFQenZ3eTFmMWFvaDUw?oc=5"
+      },
+      {
+        "id": "cae86bb750e7c93911cb",
+        "category": "Tecnología",
+        "title": "SENCE Y AIEP LANZAN 6.000 CUPOS PARA DIPLOMADOS EN TECNOLOGÍA E INTELIGENCIA ARTIFICIAL",
+        "summary": "",
+        "source": "Tierramarillano",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUJOVjA0QWE4NUs3RzFQNngwV3Nwa3FQdFNVX0xSeVR5amRaWkVvYTEtT1prbko3UjZiU0J0THNtQzVEZkxIT1A4c3lmVVA0b1dNUGVoNGpvUTZuMkFQX2YzSWt4WWJtd3hxWVMxSlN6VzFyX1VuR0J5YW1HYzIwc3UyNGt0bDkyeEJUdkd6SldWQWZPWkQ2bVRtSUdPaEtrdXVmZ2lTd2VxTHdSRVBDbndLYWNwOEFlNkpjeDdfT2ZJTUdt?oc=5"
+      },
+      {
+        "id": "2e13e282c93d73875c71",
+        "category": "Tecnología",
+        "title": "SENCE abre cuatro diplomados gratuitos en inteligencia artificial, ciberseguridad, programación y redes",
+        "summary": "",
+        "source": "SENCE |",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWhCeUVoSkR6OTRaUFM2bjhtOWplWDU1TW94aE43eEJsYWxUQXFNQlZhQWVUaGxTdjFwUkx3OEpraEZsem9Vdm9TSnN1T3V6SWxfMHV0ZXRUNVI1c21kcTRPc1dwTzVMMXNLSlp4ZkFyLUhuRUhnWHFsUTNGV0NoNGlLM0RKelExUXEzaEhrdE9ZanVIbnNyOFJlS2d3TmhQbHBJSzEzY2lfVHNwYnZOaXZLUUhXeThodUd4cVZGd1p6aFZqaEs1Q1NjRzlSNHhUdlFSMDJnQQ?oc=5"
+      },
+      {
+        "id": "90fa5857bbb415a535ea",
+        "category": "Tecnología",
+        "title": "Las 10 respuestas de La Rioja a la inteligencia artificial",
+        "summary": "",
+        "source": "Grupo de Puebla",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcXhGUWhWV1hZWHhCSUlCRzNxZzhRZEFZbV9veFJfRUZ0M1BGWkJRNUo1cGxSMGxtQVZBcVVmLUE4cW9ON0NuSkV6Y0V2eXVXc1FCcjdGd3BiYzF6enZzUWZxcnVhYkdYeGJZRW12SlU4NG03ZEZza2FvRnFfNXIzUzZwWlpJd2g4R3B0STJtSTFZaDA?oc=5"
+      },
+      {
+        "id": "8da10fc39db44046c6a5",
+        "category": "Deportes",
+        "title": "San Luis de Quillota vs. Deportes Antofagasta, final liguilla Primera B: Sigue aquí EN VIVO y ONLINE e partido",
+        "summary": "",
+        "source": "TVN",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkNfaFI5VmVhYXBDOGRJX3RCbEpQNFN6ZXpzVk9WeWZvOGwydXg2QzRTaW90eXJ1Zncya3RVTTdsSGlzbmVaQlhDSEFQZTNpMTQ1YUg1UmZnOTdScURJYVB6bThUQWdDalRydTExR2hFcnVwYkZQaHh0NUJlME9pR1RpWGd0NEFVemRyTXpZZ0RmdGx2N1prcU9GRng2bG5tX1B1YTdaRmdIVXdGdUltMVl3Nm3SAboBQVVfeXFMUEJoaWN5M25Ec1FoQVVmVE1uVHpGX1diNWxYOWZVdHBlWHdqOXNJVmJ2UVV1MUdid1UtbFppSFg5dE5jTm1wSEZqMWhpMVE3UkV2YXUzeldkOW5mRnN0M1RIYVdMeU5tUGVCTG9IT0FOZ0tsOUVuRDQ2RnU3T2FqVGZ2MDF3ZXZrOHFqaEoxLVVkVk5rQ21vem1KOU9HUHpBWWRsV3ZFSEJJZy1YWElWNXpQMU9WTXNmQlZR?oc=5"
+      },
+      {
+        "id": "2ad02aebcc2aef2336cb",
+        "category": "Deportes",
+        "title": "De las críticas a la gloria: el desahogo de Castellón tras ser el héroe de La U campeón de Copa Chile",
+        "summary": "",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZzdtTWNvUC1yalJFeFJHMExlbmVZcTJLOGtBcE5laHo1SnQ4X2VSUllnNm5reEVrcU15SVIyS3JrdjN2bnBWcG9kTGZnUUJhS19aNFJsR1VidGpmdlFPVXdmeUtfOU1oUm5FUWJEVVhHWnhFaFlmaDlHeTNueFRmay1mRDFVOXZrazFfaDBtbU5DUHMxV0lDbXV0S1lzVnViZUpuYVhPQU5rWS1XUk5FUUduNktzSVE5UGk3Tl9KT2hlRFU5U1J5czlPR1hBeUZkNkpFOXJXZzBQUlpGVVNzMVQ4QUFIaFp5aHprRVB3YUFUYVg3SDNuSVYzbngxSFBNSV9IWTZNUEJ6U2lOdy1WTWt2WQ?oc=5"
+      },
+      {
+        "id": "5ba5b0a53df4a3a91c42",
+        "category": "Música",
+        "title": "Jean Rondeau, el revolucionario del clavecín: “Los artistas tenemos el deber moral de hablar de cuestiones políticas”",
+        "summary": "",
+        "source": "EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlNIUy1VQmVndHFEQW5WMHAtNlFpbE1acVVCS21Mc2RYLVJzWXJiTDBXUHQ2bXZhNWZwaU51TjEzNG5JVWZ0bXlkWXlSamRZbUMtV2psZmwxVVJCYnktNkFCSFgtSHNGQi1rYldsdmJYeVFoNDVHSXdMdmphall6aEtjR0JSVnpNeXo5UW5BQTBEMnlodi1kVE1yUGtSNkwxRXd2Ymd2YWxlZVdXQ2lOVzZCY3RBd1JMd3h0c3ptbVFkTGtGVHVLYlQxSUdBYnVFSDRjZVlZemhJa05qTHBDalVwZVZHU1nSAfsBQVVfeXFMTU9QVnp0aUpTUkhSZFoxYnJISHhzZUdsdnA0SnV6VXFoUDJoUDYtak5OTkoxS0JmcXAyYlpfaDBEVWJzbnEwcDd2WnpiVFYyaEtaNVJ6V1Jad2R0ZzBzQU9jbEVXREdYNjExMmViNDhNRFJKQWQ4SlJaVnJXMS1YUU1PZnVyTlU0LTBwZnNLTUoxTkZYT2trTVM5QkFmMmF0OHhlYVJOMWlELVA4T2g0eHcyV3MtWDdaWXlmZEJEU0dlZHV1NDgxdDZzMVFRXzY4M1VSSDYyVzBPVTduLXV4S3pyOEcxYlozcEg2SkNPZnE0cnh3ZDhBcV9hNzQ?oc=5"
+      },
+      {
+        "id": "b4ec10d733553a259561",
+        "category": "Música",
+        "title": "«Música Clásica por Navidad»: Marta Tejero y David Barea llenan de música el Auditorio Municipal de Archidona",
+        "summary": "",
+        "source": "Las 4 Esquinas",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLXlOcERTaDlweHVWa3FrSWlGaVk4WVFkcGd3QkVLTEY1SXJtUnBvWWNhbWRqZkJFS0FHNWpyVjJDOUF0YmdEZHFnM3BXTTJkU0JMVVZBeG93bFZoR0RxTWxlN2QySVVNUjJtbEw0TnhCZkNlTW5sQXlPNWZRa3N1WkdKSzQ4cW9MTHExTVdxZjRyOHdBWHBRVXFTcDUtWG10UnY0MmNGTU5FMkJQaDlQaUhlUDFzQ0JnZlJsZDFocnFJczJaUUFydFN5elI?oc=5"
+      },
+      {
+        "id": "60eb55327bc2515732b6",
+        "category": "Música",
+        "title": "Federico Nathan presenta en Asunción “TAR”, un álbum que fusiona jazz y música clásica",
+        "summary": "",
+        "source": "La Nación",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbm5IakpRRVNLZTVWMFp6SENMdXNIZS1PODlRVmlhczRlb0huMUxQWWg4RndOM3FqWDJuOWxCSkpUSmtnSkVFSFVlakxoYWNSWnNCV0s3cUk3enlERWttenNFNjVfaUhRNUM1bFBYS1BYb3dUNllZM1JwUUVCaDY0bFZ3NDFEZmdITXVycmxxdnk4XzVvcTJ3aTA3Y3lZTzdRenZuTkFldW5LenBtd3Y1Q2RERGRnczZuQThQNkJ5R3BDOGxHM3l4M05DUUdMRE1I?oc=5"
+      },
+      {
+        "id": "5654263e6c33f1e34c07",
+        "category": "Música",
+        "title": "Una cantante chilena transforma sus inseguridades en una canción y prepara un nuevo capítulo de su carrera",
+        "summary": "",
+        "source": "Radio Concierto Chile - Sólo grandes canciones",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSk55dC1nOHdWV1JPeWlkTDQ2cnVWSXRYbFhCcWtxdExrVlpBdDVUWlVJWS01cUZqTUt3WUhMMWRid01FOVNVV1JzSnJXSVlFLTJyc0dJakdWcHd2dHJ2Q053dUZ0TzlfNi1teS1sVllkOEN4VDFYUkpza0J5akYzTWliaDYwTG1TazJJQzNQVjh1Z2Z5cWdaMERlV2RFWWhzVGxtODNCSks1aGlBX1FVVlktT2pwd3lySGxuNUVUczcxcTV2TVhCQmlYeUNkcGtKd1JpNzhyNmMyaGt50gHcAUFVX3lxTE5KTnl0LWc4d1ZXUk95aWRMNDZydVZJdFhsWEJxa3F0TGtWWkF0NVRaVUlZLTVxRmpNS3dZSEwxZGJ3TUU5U1VXUnNKcldJWUUtMnJzR0lqR1Zwd3Z0cnZDTnd1RnRPOV82LW15LWxWWWQ4Q3hUMVhSSnNrQnlqRjNNaWJoNjBMbVNrMklDM1BWOHVnZnlxZ1owRGVXZEVZaHNUbG04M0JKSzVoaUFfUVVWWS1PanB3eXJIbG41RVRzNzFxNXZNWEJCaVh5Q2Rwa0p3Umk3OHI2YzJoa3k?oc=5"
+      },
+      {
+        "id": "ba6d64c0894691baa432",
+        "category": "Música",
+        "title": "Encuentran sin vida a José Hernández, líder de Los Calis y voz del éxito «Una paloma blanca»",
+        "summary": "",
+        "source": "DUPLOS.CL",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJmcWRqcTVWbml6Zm56RGREaEZTRGV6V0RwTHJXR3owbFRBS2hJakFCOGlnRjNOOUFXR1RuN2R4QV9VZFdWNkhUM2JWZGstZTk4ZkY3TndWeTVLTllnWEphMDAwTGI5dW9tTE5vSjFKZlFYRnFlN2dSLUxLMnk0N1dLdXYtY1R4Yl9Z?oc=5"
+      },
+      {
+        "id": "84dd57015ddbdfda7785",
+        "category": "Música",
+        "title": "🤔 ¿Sabes que ya no solo triunfan canciones creadas con inteligencia artificial, sino incluso artistas? 🎶 Europa exige identificar las canciones generadas con IA, mientras YouTube o Tidal adoptan medidas para regular su presencia y sus ingresos. #ia #music",
+        "summary": "",
+        "source": "Instagram",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RQk9nQXMweTV6aFMzdi0wMm52YV9IWHg4ZXNNWkZHLVhmekpPVUFicktadlJYQ0UyRnUtOUdqa3FMb3FNNjRBWjRyYWUwbmpfaTZJdl9R?oc=5"
+      },
+      {
+        "id": "musica-2026-12-13",
+        "category": "Música",
+        "title": "Norah Jones — Come Away With Me",
+        "summary": "Nuestra recomendación musical del día. Una mezcla de jazz y suavidad para comenzar el día.",
+        "source": "YouTube",
+        "url": "https://www.youtube.com/watch?v=lbjZPFBD6JU",
+        "videoId": "lbjZPFBD6JU"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "articles": [
       {
