@@ -1,5 +1,363 @@
 [
   {
+    "date": "2026-12-18",
+    "articles": [
+      {
+        "id": "b8e13972d3a17751b2ad",
+        "category": "Atacama",
+        "title": "Seremi de Educación de Atacama inicia jornadas provinciales de difusión de la estrategia “Chile Aprende y Avanza”",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQlo4N0tiME80NEprZzd3VGRXbEF6T1pMaDRpV2xrbTAybWxWZi14TEZ5TFNlT21HSlJfQWpWQVYtMjludmpxYkZUQ2ZFTGJmbEpLR2Q2S1R2V2FGV1hBNlQwb3o2b2hFMGNORFJ0NUZ5UGNHRHd3MHNnLXdORHNzazRoYVZTRFA5M2I4S2tlbkhfQVJiU0kxT1JPanB2STRfNGF0YVFWbTBrNmJBRjJmX3hZRHZ2X0xvU05yT3FzbFdtNHc5OXZLNFpuMGFWRl80VHpwYTBxUG42cHVnakZ2dzdXTlNmYmE1WVE?oc=5"
+      },
+      {
+        "id": "3273e6e3bb113dfe86df",
+        "category": "Atacama",
+        "title": "Persona que cayó al río Huasco logró salir por sus propios medios en Vallenar",
+        "summary": "",
+        "source": "Medio digital El Zorro Nortino",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM21RcVluS05CMnBxQlMwRHdVdF9wVUtBalpWbTZ0SWxnMzU1dTdQMzNKQXVTdkJyNzBmSjlLZGc0ZFM2b2VpQWpDRlhhWVd1ZTlHTDNyb1JRemlRcmItQUZYbWI1eDRraXBrTjlsTzgtRHd4UDdERURkZnN2TUlKU3h5bEhjbmswYTNFeXVFQ3ctLU5sNWJmVVZMMHptVmdBcXVOSDkwc0V2VWRxc3FCajhJbk11WkRjWVdv?oc=5"
+      },
+      {
+        "id": "f8861b63b0a2860fc36d",
+        "category": "Atacama",
+        "title": "Copiapó encendió su séptimo árbol navideño y llevó la magia de la Navidad hasta el sector alto de la comuna",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU2dhSzEtYzgyRmNMR2Q2c0pYVkp1dG9UNktBZm9jX01tUUFZQnlaS0lJRDMydENoRFJ2dGlTd1RPSGl6clh1UjBXakY2UGp3cjBBMXcwUU9wNmZ3dkh3YVJNYW04V192UFNiLVQyalBiUWRiZHVhWFhjZHk4dXpWRjJsVWw0aFMtYUNtSHBmaV9hVy1Ubmx4cFJtSFhrTVJaMlJEbV9GbS13YzJPWDVQN1QxQkExNXdncC0zX2p2YmNJYmpma2ltMUlramk4RTlIeVRobDFYaXBvZWtoalYtMjg5MHE?oc=5"
+      },
+      {
+        "id": "fba1b022894d5c4e8eb3",
+        "category": "Atacama",
+        "title": "Arturo Vidal realizó clínicas deportivas en Chañaral y Copiapó para compartir su experiencia con niños y jóvenes futbolistas de Atacama",
+        "summary": "",
+        "source": "Tierramarillano",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWEg4enh3VjYzeV9fRnVtRDF1Q2VrS2lmOGdXcmxkcDFrVlNTMlpJOG1sV0hEaFJVQ2FDLTBQU3ZjRTROZmtVQlRYaFhMWDJiUHZtVDRHa2hSb3h1Vzk2alFnTm93RzVPRHRkelV3MHZ4Ujg5QllWZHRqa3dQVmVRVkEzYUNnampReHZpUXItUGdlTG50LWZ6Uk9MVVZkbnpNVzR5M1R3V1dFQ3ZMdjFqWWJGTENpV2N6RHRIZUZ1dlJLcGtZNUxrSTZtX3ppYVdnX3hrdTdmdGY2RmJBNHhzMTNiTDdxTVVOSTBTOUdJcHpfWXpxTDduS3BIcTZ0NkNxMktmcw?oc=5"
+      },
+      {
+        "id": "59f53e8720e3cbfe63eb",
+        "category": "Atacama",
+        "title": "Papas a $1.600 y zapallo a $3.000 en Copiapó: las alzas de precios que presionan el bolsillo de las familias de Atacama",
+        "summary": "",
+        "source": "Madero CL",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1pXRlhrZ2dWQnNQbGZoZmhzaXRja2Z1enRGWnpHRDZQZU1wYWtmdEdNSTZVSWxGbmFrczltMlFuai1KQ1BWd1NGU196a3pKWnhvSjNnMDZNbC1iYWxhOGJTaXEzOXFENVpMSEttZDFTTjhaUFVOSnZZUlFlZk5yS0FyR3RDRjh6UVd6OFk3dTFiTWc5MWwyUFFRSF82cUF2SFZxSjlnd3d4emt1RERPN0lVeFl6VGVocHgybGEwX2UyTm9mak16MmhLa0VvT0xL?oc=5"
+      },
+      {
+        "id": "903cf212cfd2b2c9b28b",
+        "category": "Atacama",
+        "title": "Empresa minera licita servicios integrales para sus instalaciones en la Región de Atacama",
+        "summary": "",
+        "source": "Portal Minero",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE1sekpYdVZXcG5hWEN4UDBMSUJGRkNvajJ3ME1faHF0dGd0M3F2R0txRTB3YW5XLWVlVEpCZzNrc0VxT0hfaDlBSnY5NjJsMU1sZlQwOE1kckQ5RE1feTJkQXBvQ2E5MkZlU192UERZdnRNRnU4eWJSYVM1YndPNnZxa0FzV3lGTTJudU9kd0o0VmFlcldjWUlfZkRxRHZvMW03QUQ1RWJrWW9DQ2JROFZnZHdGSklIZFE?oc=5"
+      },
+      {
+        "id": "eba13267d3f65280dedb",
+        "category": "Atacama",
+        "title": "Un hito para el patrimonio y memoria histórica de la región: Archivo Regional de Atacama recibe su primera transferencia documental",
+        "summary": "",
+        "source": "RadioGennesis",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdldmNVNjUW9CZHhXNHVaalE5QXF2bDZMSEpINF9ZU24wVVhGUk00cU1qTy1GeG9GbjZUcWdxWEhZeUFGeEx0dXpUMFo0NXpsLVlvZV9NRk9XUUNNcHVkeVd0NmJDUTJPclA5c0ZzZ2JxeHZnTmxwTVduMWxGX2dkbjF4ZWlGMmp5MHBtOEUxTGxGQ3BtTF9NV3g2djJ2dFVFenJCallKbjJ6N2oxR2NwRFFEbXRfVjRLekdMZllrYmpQU2FnUzFSVHpZSlpzM0JBald4ME01UkNQQkdISVM1cWRJQ2RETHpCczZ3YncyRlZ4ckw5d0tqNHRWRHAzMV81?oc=5"
+      },
+      {
+        "id": "260be033d11bf81fba72",
+        "category": "Atacama",
+        "title": "Agricultores de Atacama destacan resultados del trabajo junto a INIA y proyectan nuevas oportunidades productivas",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb1FNenhiYjc0Z0J6d2FVemtBQlV5cmRvY0tacjJiYWJaSG4wYnpxei1vWjIxREp4c3hpZFBxRkVUVFFvbHIzeHlKYUs1N2N6UWhnQklTQlhxa1RZdFljUEh1Y1BxZklfc01BXzNCR1VhbjJjZ3E3c2s0V1JBZ0tuZUJwYjJMV1dBcEpwbmhqSUg1WVppZDZuQlUtdGx4WVpIRXV0WEgtc09Cb0VKUDZUd3BlSjJvT0FNWEx1SE83VllYSDF4d0pHLUM0aVJ5UEk5cTE3bk40R0FHMm9kMVptYml6TDRadGVvNDFEUQ?oc=5"
+      },
+      {
+        "id": "edc318702301b65f5db4",
+        "category": "Chile",
+        "title": "Ximena Rincón, una política con experiencia y de pasado en la centroizquierda, llega al ministerio de Economía de Kast",
+        "summary": "",
+        "source": "EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQVVhT1FpcVhHX1NyME9PZVlCV0diMHpubzNwcWFyelpGWTFIMFJFV0o2R3F6RXhZQ0wtYkViT1hnU2FlVDhqTldJV0VNXzlTZ0Q1b1hySXQxNURGRUhpQUxzSmFEM1FpTWttMmdzc1VBVEw4UmR6YWthMGhoRWJWVHRPMDcxNnotc25WazdoZXZ1Xy1yejMtSjZMY0hFanBvNFJuNDhTZUdJRVk5VFlqclkxZHBmcWcwanBydkg4SE1NQnRnR1RXdlREemxDekYtS2MzWG5Sem9ETWttM1JtVHBkenFFMzVPc0Rrbjd30gGCAkFVX3lxTE1wT096SVhNcXV1NHc1Q3dnZFp4WTl0ZmVJZ01McEZxeURtVTdLaG05YlN3NTk3TlhrUDVtTnZRQkFpLTFyaHU5ck0xdkRjYVlJOVFCSTRVT0tOLTJ1SkZIdEUxVC1SdlpSTDgzLTFnbEtZMjExMUpNUlpOWTJRd01PWVhuNlE4OWdoVzB6TDItUXlXN3k2bW5pWEJxSWJIR19mNFB1aUZZLWVrQUVkVVg2cGVRWEdhbXV0WEdTb0kyRUFKMk5MRXNLS3hNVzRrYnZBSjBRLWdINWdBUDZTTmt3NGZ2T0p0a3ZFVnlfclI5Sk0zWXZ4ZFhMS1E1U2pLNTEtUQ?oc=5"
+      },
+      {
+        "id": "99deada00c865d497b63",
+        "category": "Chile",
+        "title": "Ministro Alvarado tras ajuste ministerial: \"El Gobierno ha decidido fortalecer la acción política\"",
+        "summary": "",
+        "source": "Universidad de Chile",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUWhNbmliQjZZbjRfRHN3Mi00UGVfN2E1T0hOQ0NSMmY0bFAzbFB5ZTB4R2N2TC1DdmU4ZEV1cG9zQnlsVlBtSS1mYlpadXdPam9kRVN3STFRemVUbGJqN1ViX1A4VWtOUDN4NjU5cTUwVXBVNDQtUTZtZTJpZE11d2taa3FBUFV0TU1mcEtvLUNVejhMRzRnVFRobXR4MjBnc0lQZUxROXFTVXpLLVB0d2p0ckM5LVhJZEJvYTd6aTItdE95V3pqb09mQQ?oc=5"
+      },
+      {
+        "id": "8115a5d6085dd50103a6",
+        "category": "Chile",
+        "title": "Bioeconomía avanza en Chile, pero la química verde sigue sin una política nacional",
+        "summary": "",
+        "source": "El Desconcierto",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1MyWlM4OURwei1KdkFpU0NueUxkbkNOQUwxb1kxdlY0TkZUMnJ3WFcyblVzY3FYOF9hd25iTFBzZEVIbHRxNGFNbkZ0bXdhUk5rRjVLRkJXdk90Mmp5bTFEdDB6MWdnQ2V0NjRtdkNEanljbTViWmFIZUs2cWVSNWdmS19pX1pZZEQ3d3ZnSzNueWJCdmdhRUVFYzF6ZVctMmlaN2RaWnRDb2MwYUhfRVhxM2FZMndPeXVn?oc=5"
+      },
+      {
+        "id": "097f34e18a6573972886",
+        "category": "Chile",
+        "title": "Bolivia y Chile avanzan en una agenda conjunta contra el crimen organizado en la frontera",
+        "summary": "",
+        "source": "Crónica Digital",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTFkMGRzRWEwSmRVOXV0Q0VjbE5nVm1TZXViblVGckxkOEc1ejU4OC1PUEgwcExyQVZYNUpWcG9vTlZIYVVGSHI1aUc1NGJhY2FFbnR1djJNTTA1Y1k4akJuMGRtTXJOaWpGNk1CYmVMYUUxeFFxZ0xFZldMS0VUUEw0LVRCMXR4S0xudzNNNWJuUmNBODRVOVc0WEFrckE5TG9qYXNkOEJESFpRdzREc0Y3NTNTZ0k?oc=5"
+      },
+      {
+        "id": "773522f865fe51539d5e",
+        "category": "Chile",
+        "title": "Embajada China aprieta a Chile por crimen de empresario chino y exige seguridad para sus connacionales",
+        "summary": "",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSnVtZWFZX2VteWRHaW83T25hZGFDV2ctcGNWM2pOazJkTjgzeGtnTUduMG1WNUVtMl8tMGM3RWhEVWNpcnJOM1BQT18tRW5fcmQ3bmZ4c2tocVUtb2JKOGdIYXc0clViRjRrZm80UGVycXNPRVQ2WUR4NlRMVFVwMVRLUXNvSFllRUVyMXdiTFQtVXRNYmw4ZHlyeGFNZjc1SktlZ2xiekFMWjhkUUMyOThuR0xUNERCcERrS1VTOGVVemdhc01RXzQyZ0hkQzM2OGw4SVpOd1NNcnc0cDFXc3h2bnhOdGtOOWtLMzFBMGFKa2oycEtfWUt6OTlZVm9iT3h3MkxWTDhRZXhzQWl5bHVwTQ?oc=5"
+      },
+      {
+        "id": "394050eadae9063d34e1",
+        "category": "Chile",
+        "title": "Casa de Moneda presenta al Senado tecnologías para fortalecer la seguridad documental y la trazabilidad",
+        "summary": "",
+        "source": "Portal Innova",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1pNU1NZUS00SjlLcTFvd3lNdjJFMGVGNGNhZTRaZ3VnTW9BdHRBNWdLNlpaQzdlc1N2UnRXaTRYTFJ3MjF3cUFya1NCMl93aUhzNjRnNEIwc3FLdW9fNEUtN0pPNE1peWN6bkxLN21nWVYyYkItcDFlanVVenV6T253ck5MZm4zNU5PWlltZXU3RGU0U3FXVmd1bDJ0MVAtaTV0MHBMUW0yV3J6SngzdmlPay1jcXNjTTJPb0VfT3dzSll6UGkw?oc=5"
+      },
+      {
+        "id": "3e46393b265c7c37066a",
+        "category": "Chile",
+        "title": "Psiquiatra chilena participa en campaña internacional por la salud mental femenina",
+        "summary": "",
+        "source": "Cooperativa Ciencia",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVVlsQ0NGM3R3YXNsNG5xLVBzQnhuV1ZYREJjYXFpZ2hERWVjUFVEV3BEUG94SlhEVTJ6aU1Ud1piVmZoSGU5VGNMTjJLcDNuM3J1c2g0M3JaQ3lSdU9pSzU5Y1lZUjVoTmhwMTlBWmhnX29kXzl5Rk1LaWtOWU4wNWpxRzdlUjlzNmhPdktGM2lMMU84YXZFVUE1ODJlajUzejNBcnM1c0JzcVZ5R0hTXzZNZ0JjOGZaMFJPNlh5NmR0MEpSbGVDeWVfVDlndktBb3ZpZUNB?oc=5"
+      },
+      {
+        "id": "8d62bd87729b31a8e8c8",
+        "category": "Chile",
+        "title": "Alessandra Olivi, Gerópolis: \"Chile necesita respuestas basadas en datos, no en supuestos ni estereotipos\"",
+        "summary": "",
+        "source": "Universidad de Valparaíso",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWVRBUnVQSHlnTGRPcGpqYjducmtmVVc2cm9KeF9OVG1zcUhMdWx4MGJoSGtYVHdLWDdBZWVSdVBpdWxHYWp6QUh0YzNyMW5weTBlSWxFdnlxSjdzU3ZOb00teDZDMjJoclFXS3IzTndoTGZrTUFITXI4Q3hfRksxaF9ZY3ZJaGtQT1ppMTl4elhlTlRCR0l2clN2WDFuU3NKeVZPbDFObi1xZS04akU5em5mRWYtOHpuXzBJZGh3VVI3QkVvVGNGMVJVSkxtTEJnVHBrRmRrUE5MZ1Y1QmxxYjlXcjdQRHhSX2dB?oc=5"
+      },
+      {
+        "id": "e880b9e8b0d5c93cae49",
+        "category": "Economía",
+        "title": "Cómo es el plan de Kast para enfrentar la crisis del empleo",
+        "summary": "",
+        "source": "Ex-ante",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnRSX1ZGWXBOVWt6MlcxSTUxWFgycW1vdHl0MEhOVHVvTkljOXE5TndmaHFqOEF0eU9Bc0lTY01ZUjNrQW82VWFfSmh3cTNidG1Jd0ZyOGdLSTNYTldMZENQQmJuZ3B3Y1AyaHZaQktvZmhMNW1vaVJyeUI?oc=5"
+      },
+      {
+        "id": "e2f171514926f1f02ea2",
+        "category": "Economía",
+        "title": "Cuarto cambio de gabinete de Kast en 9 meses: empleo, inversión y minería marcan los desafíos para el norte de Chile",
+        "summary": "",
+        "source": "Madero CL",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVA3QXc2TG9HYldkcjVUdEVycFByT0I4SWF1Sl82VmY1V3NHWXg3NVNOVXg5Qkc1WjRHNkVWMGktZ09jVUlsdHhsNUhmd0oxYURuSzFrb2xxUkhkTmV1VGV0Wk5Ma3NpRTBmbU5uRTN5cTVHbXVEUC0xWTdXRVBHWFpudkR4U2ZWTUJvQUZpYjYxMS1rcW40cWpOQXNITGtWOXFraG9JelBpOS1UTmFoM3FWSkdDMDJsYUFEdG1OQlVJTlc4dVozcUtWa2tmQQ?oc=5"
+      },
+      {
+        "id": "6421f20e8062614f1275",
+        "category": "Economía",
+        "title": "ASIMET pide urgencia al nuevo equipo económico: crecimiento e inversión son claves para recuperar el empleo",
+        "summary": "",
+        "source": "Diario Estrategia",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVDFTY1ZWUlFzS3JOWFdnUHdIX0hZN2xZemJWOGZocmJPQVhBbGduNjhVZWF4cEU1ejVjc3hiZ3VRcDBUblhjZERtUVlhcTZsWTRlLW9MRVVfeHREQVlKcXhkVGgyQ01xNDd3NWhCYnZXWDM4NUItVFIzbW1PclJaeS1sRTZ0dUVPNHFycE5iSnM4QXNRZGlLVU5BSnA1VXNPdzE1b2tnZVRYaUhiSVBTUk9HWTFSSnV1WnY1VVozckxVN0ViaWI5WWxGMGtOa3JWd08tQ1NNdkFad3pPYkNEQVc4eGRDa0k?oc=5"
+      },
+      {
+        "id": "ca5409f1b4a19ed214cb",
+        "category": "Minería",
+        "title": "Chile: SCM Carola presenta proyecto de expansión minera por US$ 340 millones en Atacama",
+        "summary": "",
+        "source": "Rumbo Minero",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVC0wU0JIajcwbko5TXZBeUtQb0VTQkRuLUNHeklLMmZqd1VvcHZTS3Y5cHVtQVR6MWhxUXZPSjdsUEpWcE0wZHVYSkl6dkFpNThqWDJ1bjRSTjRPbnlVRi1aR2NzeVpVdjJyd0c3UTBCci0yVVlCZ3M4NmEzMHdIT0JPaFo1ZjBQS05nZFk0SXNWS1ZWTWM5OQ?oc=5"
+      },
+      {
+        "id": "e74cb0581d8e84165797",
+        "category": "Minería",
+        "title": "Kast deja a Daniel Mas en Minería para hacer frente a “la producción de cobre más baja en dos décadas”",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkstZTBHTVpwd3VGX3hDS3Q1VE11T0hnN2JZX3l4VXNZT09tYjg1RjNJdHdTdDczMkdLOXRxbkwtUHNMWFpHdU5wYlNmVVF1bVdpTWdoTC1BTTRxMVNRazJQOXNEeXJFa3lCY3VVOXE3WTd2akNjeWdYTjlWdHJOTWd6LXhiNC1GejhvX2U1NGtmMDZnMVFRZW01cE8wd3VfWlJkY0RjRFlpQU9SeGZDTUdzRk1BVV9jdEJ0UmFRVVJheUN2MjVhRlJTbjJnbTE4eUZoTGRLb0QwSVU?oc=5"
+      },
+      {
+        "id": "a7a0c9aad94e7ddcdcb8",
+        "category": "Minería",
+        "title": "Chile premiará a empresas mineras que impulsen la participación y permanencia de mujeres",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZU10Mm1fVlRfT2RQVkc5UVhtYVVGZnc0M0tTT0lMa1J1eExybF94ZW91bE1ObC1vQUU5Z0RwcVZWWVF2QjRVNUU4VnVHbVlJd1BzemVON1VMLUZhYm9HbG5tQ3BJc1N3OTVmMjd0aFYxYWVNX29IWjFBWGlkVTlUMU4wNExXOW1zMUoyQVVaVU5mTFVjTmtlOW9fM1VScnVCMVZlOUR2dE9vNkp6azhFdA?oc=5"
+      },
+      {
+        "id": "d4cb8e773ffe067ed136",
+        "category": "Minería",
+        "title": "Exportaciones mineras de Tarapacá crecen un 58% pese a las dificultades productivas de Chile",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzF4UXVjZldLTEdvS1hDZHFZY25sa0NPSUpHdEFXdFBTVWxMZHBlcUJsbTVvbTdwYXUzcmdtelFVQkJjald5dW4ydmY4MUJpVGJ1LUJjNVgtWVNxQi1MRVU3dmh2MmpqdkVURGU1NE40MXhteWpDRlRMa3ZHYy1TR3h1UHJNT09YNlFlbk0tTUF4RWdaVzdvbUFYbVBYaFNqT3kycmdUeHZuTnB2bDA1STJ3Tno?oc=5"
+      },
+      {
+        "id": "b92ee952c7b5d4e4c16e",
+        "category": "Minería",
+        "title": "Codelco estudia extender el rajo de Chuquicamata hasta 2038 ante retraso de la mina subterránea",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHVzYmRNVGZBNmkwRllnYTBwY1BfdU83NHdrNmVwMXhMamVQaEVKNFF5dHJmVzMxXzloQzNuTk0zUTYxRW5taXZGTlExU19mbzVjbm9ocThIa2d6Uks0NUx4ZlJsV3E3OTdiUUd1R2JUenU1LUJhaFFNQWJRWkFKVXMyZG9zQ2tXYW8wSnpVazZ3OFhZODJlUUpMbnpsVHJrRjFaMnpCWmYwaWN6OWR4V3RDa1RVV05yeXc?oc=5"
+      },
+      {
+        "id": "0c20ce7a99b055336393",
+        "category": "Fiscalización",
+        "title": "Piden que la Contraloría de Chile analice la legalidad del alcalde de Punta Arenas de impulsar la navegación a Malvinas",
+        "summary": "",
+        "source": "Agenda Malvinas",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS1NhMElTa0Fvb0V1dm9KQTY4TG1XN1M1LVpZdDJqakRKa2pIM19OcnRWZmgzaEN4TGx3dVhtbFVYZW1faTNTZE1nY0JOSl9SYWhGaVJtU2p1U2tVSE5VOHZmZFYwbWstM1BEMERyM1ZSb0MwWm1FY2FEQnF5X29ha0FCZ1EyT2JxYzNhT2pUSmhYLXY1QzNEaHZXQ0NYU211U2NIcWN4VWNXWV9FTVRVbDROZUJQUUhLRDdUdnNmUEVaaGtobkk4ODlNbGEwZ25SQ2xBS24tUzc5WWxXbkk3REd3MHRqcHNfSUdYYl93?oc=5"
+      },
+      {
+        "id": "c369c05284af4b5ede12",
+        "category": "Fiscalización",
+        "title": "Contraloría mantiene facultades fiscalizadoras sobre el Metro pese a arbitrajes",
+        "summary": "",
+        "source": "Diario Constitucional",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3piNW1Fc0QtUGU3RVY3S1h1RVlweE5LMmZJNzRWMDJGQXpFNjhiaWQyYlV0dFZROGRESGEzbWg4S2ZyQ1Jwd2hDZWs2Z2N5LVEtZUJ6WXIxX0RsY20xcVBEdTVaNm5IdXFsT25SR2hGU1pNckhhVnNFVG5yMzhIQ1RvWDlISklEckdhcmtSX0ZIcnVyQkZjT2xwLWU5MThwTU9sYWZma285Qlc1Q09SYXl6V3ZkcGZaSnlsVEUyeHBEanRpa3c?oc=5"
+      },
+      {
+        "id": "c36ee5999d209ab48cca",
+        "category": "Fiscalización",
+        "title": "Contraloría oficia a Conaf por su campaña contra incendios con un video hecho con inteligencia artificial",
+        "summary": "",
+        "source": "Canal ViaX",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcEx2REwtTVl0d0U5S0trMzJNbFBZeVV0V3ltTm5JZlptR0h4cWFGa0tqdGR4LXoySnpIbUNQTklfcnpJUkVnOWxueHdra1c5cWRQVXNFZnpXNnZpVDFFZzQwSC1wcFZOSlhVNG5nRVdoN0VYSWlGaEhrOFl5V0lqQ1FGbm44NGw4eE50RlF2X240ZFRzRnJ6R0JvcWkwUTVld3J0cmRPdzZQUi1BdXQ2T1RsR25OMFh3cGVRSGo2RWRLcjJmMERKbUJJYWFPN04zZVc0?oc=5"
+      },
+      {
+        "id": "3fc21879f7fcfb0bfcc0",
+        "category": "Fiscalización",
+        "title": "El presidente Kast pide a su Gabinete “terreno, resultados y humildad” y le raya la cancha a republicanos: “Este es el Gobierno de todos los chilenos, no de uno u otro partido”",
+        "summary": "",
+        "source": "EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNjBhNDl5a2hrMGNLd0VOM3FqV0JkTGpRZUlFX09nTG1xNlNua05rNEljLXhwRXRreFQ1enlOeVlXT1E1M28ybE9rdVhhSVQ3X3JMSkVZZnNlZFVvUURROEFqLWwxdV8wTmtiSEplZ2Q5RkdRRFpVd0pXZW1oelpab24tUVgyanpPOF9yZktlZC03SWs4Q3A3WC1sWHh1VE5kSUJCdmgzQ1BYZF9ndkdnbjlIRk1pSkJJczBHNUlmZ014NzNxbGhlaXpjUHBWVFg1bGVmdHV0TU1ETmlyWUtHTHY0SU9lejlLRTlNaXR0OGdybU9yaHRnUHNXcGJPdVlad25qeDc5T2UxX0RKMks3UHJxS3h4N2xQeDJlMGF1UWhfNWkydU5OVUkyV2o0YXhfVTh5VQ?oc=5"
+      },
+      {
+        "id": "d8eece0aa7e7944a730f",
+        "category": "Fiscalización",
+        "title": "El gabinete que asume hoy hereda un desempleo de 10%, un IFE rechazado y la renuncia de Rau contra Hacienda",
+        "summary": "",
+        "source": "Interferencia |",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEtqU25rM0E2RmFOTU1mUmlmbE94ZndKcXIyT19INzJsQnRjTXVCR1dQcC1hYlA1b01KVURTdlVNTjNqR1dwSl9DQVJGdlpKRTF3bk1Ha0RLeUZ3UG5PV05EdmtqSTZJc2FBSEk2blpqdU0wZEVSUUdhdXhxTVU4MXpRU2tyVWhNZWVPWkdldy1EQXEzUkNNWEMwaktTM3pJT3NBWmpqSnRsUWVEWDZoVWRJbHhGOGUyRVlJU1p1RWRUQQ?oc=5"
+      },
+      {
+        "id": "ed33a4084fab708095aa",
+        "category": "Fiscalización",
+        "title": "CONSEJERO ARTURO DÍAZ: “NO SE TRATA DE ESTAR EN CONTRA DE QUE LA GENTE TENGA VIVIENDA, SINO DE EVALUAR CÓMO SE INVIERTEN LOS RECURSOS PÚBLICOS”",
+        "summary": "",
+        "source": "Radio Polar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOME1YTjhSZ1ZhZlRLWWVRQko5cFJBbmRkVzNzYjJqaF9RMmdQb2xQX1NyVjFFbm1YUG5sREVJdHA4NjZLNGFUZVdUUzIwbTlQSHozWmtYYjl0SEQ5UGZ4LXM0dUpXLTZGTjdTajg1OTdmbk9uMEdnYjlVSU1nNlNfOTRRTFFpM05MSTFnR2Y5SWJ0bnJCYkhkdEZOVTJPOGpr?oc=5"
+      },
+      {
+        "id": "8e825a7ceef44ee4b311",
+        "category": "Mundo",
+        "title": "Alfie Ulloa de Chile Telcos: “Punta Arenas puede convertirse en un hub digital regional y global hacia 2040”.",
+        "summary": "",
+        "source": "OvejeroNoticias",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUhJNjViSzFyVkhkRlZlRXhEN0c5TmtUSHF0TThoYXYxMWNMR2R4SGc5aDFTYUhEVmJ1bVhxLWNObTd0SkZjWGNEQ3IwRl81TXZpVk05NFNCN3I5X1o2SVhVd1c0Z3VwZ0RTcC05RWhkR0xVWUVNVWJpVTBGZ1d1akU0UzJrcGRBODl6UjFsbjJVTXRabGxaV2lKR3h5ZTNickpuM2xQTmswLXlWNHFfYTZCNjBHazVvVDN0bWR6MjhxZEhOQ3YxbkI5a3FoaUxxbVd0WEV0VmloRjBWeHc?oc=5"
+      },
+      {
+        "id": "55c47c84269adf86a3a0",
+        "category": "Mundo",
+        "title": "UdeC reconoce el aporte de tres académicos extranjeros",
+        "summary": "",
+        "source": "Noticias UdeC",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81dExsY2tpR0FVWEpjbzFkVHFHc1hSNGczaGUtNmxsb18yU0cyNW9pMVVDWWtRcDIzOXQ4b2kyeE50dldGOXFjaV9ORnl5ODJDUU9BZmNUX09qeW1RaURMS0xqd2dXV29oOF9sS2NYdzRSMVROYkpCdg?oc=5"
+      },
+      {
+        "id": "86aac3c887d0849913c2",
+        "category": "Mundo",
+        "title": "Vídeo. Últimas noticias | 18 diciembre 2026 - Mañana",
+        "summary": "",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0RneHhzUlFnVlB4cEJ1VExFWGltWWZPeFpnY3ozenptWklvLVpFZFJfaHFKSzUteTFiOTVweGc5b2E1TnZqQVVyYTJWbEJvcVhWMHNyOGRwejA1dUgzakcwaGs2VzFWb3oxVHlfNTBSbHk0cUlXZ3FqU1phaUtSRE1sVG9VUndaVGc?oc=5"
+      },
+      {
+        "id": "398cfffefb7a237e0717",
+        "category": "Tecnología",
+        "title": "Regulación de la IA: expertos y parlamentarios analizaron los desafíos de la legislación",
+        "summary": "",
+        "source": "Senado República de Chile",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDEtUkxfZVFPRjFrTE9UUS1Mel90SWV6SmRRTFlpcmJpWlNUWElOaE9pb3h0Q1Y4M0gyaG4yWVV5eDVsUk5RbVJGSUktSzFCMWNVTWxlNlIzdGJ2RzlkSWFzaGt1YkV5bmZ1SGhsZUhrQWJUclg4STVKRUFWVEY0bE5mdFdRT0hpQzFjSXRPMW4yZG1LWnFWLWREOG45TERrdnM1aTBkWVJ0VXJGMHBuZmVvWDdvbEVNVmxWZXBn?oc=5"
+      },
+      {
+        "id": "94ebc4ad71026b1908d1",
+        "category": "Tecnología",
+        "title": "¿Aló? Soy una inteligencia artificial. ¿Qué pasa cuando al otro lado del teléfono también contesta otra?",
+        "summary": "",
+        "source": "PressLatam",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHNvdXFvQ1hVa2ZpT3NJZTBLWE1DUWdtc0RValV4Tm9ZeEtOTkxoSzNIOENSaVY5ZmxnanRzdUR0OVNGLWJPaWdnQk1naklUdE9oUEE5am1zOEZFcHFzQTlpNWFRa2xYSkpFSi1EUFV2NVVENEw5alVVXzI5V3VydFg2U0pyd1ZkQXBMblhyLURZNUZTVG5zdDZ6c0tEU0MtbzFIQUxtMExvTEJYSGh3Nmd6LUVzR0h6YmlweVlES1BRekdvLXRCbnZ30gHKAUFVX3lxTFB0c291cW9DWFVrZmlPc0llMEtYTUNRZ21zRFVqVXhOb1l4S05OTGhLM0g4Q1JpVjlmbGdqdHN1RHQ5U0YtYk9pZ2dCTWdqSVR0T2hQQTlqbXM4RkVwcXNBOWk1YVFrbFhKSkVKLURQVXY1VUQ0TDlqVVVfMjlXdXJ0WDZTSnJ3VmRBcExuWHItRFk1RlNUbnN0NnpzS0RTQy1vMUhBTG0wTG9MQlhIaHc2Z3otRXNHSHpiaXB5WURLUFF6R28tdEJudnc?oc=5"
+      },
+      {
+        "id": "99954464b3e7ba663b19",
+        "category": "Tecnología",
+        "title": "BBVA Technology lanza ELIA, su asistente de IA con tecnología Microsoft que agiliza las consultas y gestiones internas de sus 3.700 profesionales",
+        "summary": "",
+        "source": "Microsoft Source",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSGdleV81WW45cUdZWmdEVnZNTWE0b1lyWlVkQ2dWVjRmS1p2YW1qUWUtTWwtV0RZQ2pkbjJhT0U5SUY4OGdRcmZJWm5LMVh3VkRoWTBoREhtN2xDclFTeHlZM05LbTJub3FBX0VWekwwcUdoNnlhY0kxdVBaX25ZNHNFaE5fcVBINnYyQUJTc1FvblRwWFVobHcxdlRlUjZNUXRHM1lrNUVCeFBqNHl4cUJJWm4tbldobURRVWhoNV9KT0xrQU95dTRCN2dRVGtUOTUxWGdfNnIzQUpDY2oyeXhGUTBKWGlwWTZZdTZoSWFDTUpBSXhPVnFSei02U3BGU3RhWFRRWmVzNDkyYVFjWEs5eHZXZ0gtXzc2elptd2dYS3gwalo0YQ?oc=5"
+      },
+      {
+        "id": "c38373a8a700b21138a1",
+        "category": "Deportes",
+        "title": "Deportes Iquique confirma a Branco Provoste como su segundo refuerzo para 2027",
+        "summary": "",
+        "source": "En Cancha",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDFpU0R4cmR4Z19UdUZfaTlzRHFWRU5yMHlDb1ZDNnVrUmo2c2FwU3dQQ1k3ajNxaHo1Uk5xTm1zQkV4TjRwZ1EtblVSeEJtdnhZSlU4Ty00XzV1Y2lIOHVKY1RBWkpNOXM5OEU5dFhzWldOeXE0MzRNbWVrQkxQdDRuczBQbXNRRGktLUQwMVZzN0FyV1J3V014bHR3eFBmWndzTnZmQURpR1FZdFotdG9MY0pLWGx3ZWZXWm51Q1R3dkNGMXFCM013?oc=5"
+      },
+      {
+        "id": "406dd2b391e13931d8b3",
+        "category": "Deportes",
+        "title": "Comienzan las despedidas en la U: \"No se le renovará el contrato, estamos muy agradecidos de él\"",
+        "summary": "",
+        "source": "TVN",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY0R1Ry1HakhOc1ZQV3BXVDVoaU5rUW1FOWFNend2Vm9uRnQxNWpTX2ZUTG85OXVQVzZCVExKTXhZZU1hSTNKY2l5M1MwQ1oxS0VfWHVKX25md3VvUlU1VXY0RHktOER6Ui1jVFN1dXVQVDVLNmZzUV9QSGNxa1poY2xxaWVab0J3NTUxeXJEUDhpam1QT2JONzNxTTd2YU4tTnBDalRHZEp6d9IBrwFBVV95cUxQcW82a094dVotb3pIOGRWZ3pTRENRZGRWOWlSVDhrMWFGcE9sMTBFZHF6X2xsaS1zaV9sYUtHS052ZnNoZ2llY05sRENBcjh5WG1EOC12akZXSzZkYkFVdVdZQkhjc091UnZwWFV5NXFYaXI2LWd0TjdfZDFPOXV3aXlfYzhUZnAtazhfSjZXV1ZObEY1Um4xdnV6alk4YkNJWEh3UFI0VXhnQXZ2b1NN?oc=5"
+      },
+      {
+        "id": "840738e0dc1fd78a0f38",
+        "category": "Deportes",
+        "title": "\"Esto es más grave\": timonel de UdeC insiste en desafiliación de Cobresal y aclara lío de sueldos",
+        "summary": "",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWdacFRhOXFmaWgyUEp4MUI0QkZpUnRZN1pObVpfZkVTLUNHMzRHcThFQ3hDWG5KbkhOYXpNY3ZZSEtMUi1ENkJMWVBMU3M3NFlwRTR4ZjVQZzRuME51TWw5bHpiLW1UdmJ1LXBudjZrTUxtLWpoLU5CWFdFVW91Mm01TEdYa1Y0TmxSSVl2Mmtyb2R6QV9JOVVqQ0lSWFlWTGNSamNETkZrWGJybXlQTHE2UldfZ0MxUnNZV09JbTZvVy1EN2RWRUFEcVdvSEdpLWtpS3pndmc1TlFGeVp1QkZfWjV4V25PZHdmZk9UWkZNUkJmX2p3a0RvcDY5SjBaZmZyTm9iSlY3MzA?oc=5"
+      },
+      {
+        "id": "88420bf4e18f28334525",
+        "category": "Música",
+        "title": "Los conciertos de Navidad que no te puedes perder este 2026",
+        "summary": "",
+        "source": "Time Out",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWpFRWVtUUVOaDFCY2c2Y3U5eHdyNFlxMkY0Q2h4aGdNM21RSG44SGVvV1c5NlNCamFiRlpvcjd4bGR5T3BrME5KTmEtS3BDTEtlNjUtR0JxWXNiOGxSSk5QQlJRSUQ4aDZvOVEzNzktN3Z6X0VVVVA5TjFjWTBGbHlYNHhaNUpjeHRqSU9acERXazFwNERNZjhOX0lRMFVLTGFTVllsSFlMLTBr?oc=5"
+      },
+      {
+        "id": "549fd2a31bbe5c61cf6d",
+        "category": "Música",
+        "title": "Himnos del Rock: «Años 80» de Los Piratas",
+        "summary": "",
+        "source": "Science of Noise",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83MjIyMjV0MHBtZHVzZ1pJRmlyWEZQTEhsZV9MdmNSemhxLWJLcEhuMEI3eTBsNGNlTldMa1EwbzNYMUVyUWlzMW0yRmV5U2l6OWFiOEhLTDBhSGRsY0RPZDF2WHFoRWlXYWlFZk12LTZ3OGppTGc?oc=5"
+      },
+      {
+        "id": "50171a82748b0038e7b3",
+        "category": "Música",
+        "title": "Series: crítica de ‘New Wave’, de Douglas Tirola (MGM+)",
+        "summary": "",
+        "source": "Micropsia",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3VlNlp5dF94ejhzQnVVY1JXUG9BWU0xMGdZLU5mR2dWaV9MWGJ1X1NJRHM1NjgzUGxHNk1ic3V2SWdHX2ptbV9zTzlOY19lcXN0LVB0ZVBiREM0UTIxMEVWYUM3bHdQcHc2VlhjLUh3TnNteGxHWngzTkhJLTQyWDU5U21FdEJOVUdNY21uaW4?oc=5"
+      },
+      {
+        "id": "14cca60ac50a94ad3702",
+        "category": "Música",
+        "title": "Muere William Sheller, el cantante franco-estadounidense, a los 80 años",
+        "summary": "",
+        "source": "El Confidencial",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWZLNTZpVTRPV0FwcURsb2hsMUFfUkRGempycnZJNm1FRGQ3bm5mX2ZIQlROZ2wwOHNFUUZrRDU4S0xjdWRYbjNMNm5Sa3U3NlFLTW5ETWNuU2xHOFN3NHc0U2ZzWm5pZ19UVmdhR1lKSXZZeDlKdy1hcm83d2lrSGpNT2o4R3U2U2dKVUpXQXZYZE05bjh2dXUyTGVSZk52RFBCM1FB?oc=5"
+      },
+      {
+        "id": "musica-2026-12-18",
+        "category": "Música",
+        "title": "João Gilberto — Chega de Saudade",
+        "summary": "Nuestra recomendación musical del día. Una pieza fundamental de la bossa nova.",
+        "source": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Y0a0QuLEC8A",
+        "videoId": "Y0a0QuLEC8A"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "articles": [
       {
