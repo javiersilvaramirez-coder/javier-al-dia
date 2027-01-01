@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "articles": [
+      {
+        "id": "musica-2027-01-01",
+        "category": "Música",
+        "title": "Frank Sinatra — Fly Me to the Moon",
+        "summary": "Nuestra recomendación musical del día. Un clásico del repertorio vocal estadounidense.",
+        "source": "YouTube",
+        "url": "https://www.youtube.com/watch?v=JYuyWrkwpok",
+        "videoId": "JYuyWrkwpok"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "articles": [
       {
