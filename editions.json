@@ -1,5 +1,363 @@
 [
   {
+    "date": "2027-01-02",
+    "articles": [
+      {
+        "id": "7abfff699267936ea7a3",
+        "category": "Atacama",
+        "title": "General Cristian Acevedo encabezó ceremonias de ascensos de funcionarios de Carabineros en Copiapó y Vallenar",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNby1nX19nRkYzSUVYc3R2VTU4R2FHbGZWM055RW1SdW9wRllDZHBkU1g1OGREc0dacko5Z1FKR3NoTzEyZEVJbmFpX0c5Z2JodzI5OVlXZVRGVGE3RDBkTE5DUzZ1c2JyQ0JsQU9vVGcwV0hRZVZLanFMcmMyTEJ3X05KU1NYZ0xaZ2pkdUktR3lPU0pkSlJqSFlnR2tubkt6QkRTN0NublZVWER1eGNIYkZEQmVLeEJGV2FuUWlpX3J1b0tRNXphUHJ0dkZOMklzQkpR?oc=5"
+      },
+      {
+        "id": "36fcc04f9798ebf1a3e0",
+        "category": "Atacama",
+        "title": "Copiapó: carabineros detuvo a conductor en estado de ebriedad tras evadir control policial en la ruta 5 norte",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdk5MRUQ2bTg0R25INE5vd1lDeGZMaFFOYXJERHdkUHppMEVKY3RjUVA0d09oNnlvWGNFcmJ4LURyd0pOREVNaENtOE93Z0NDb000MHNQc2pnTW5zS25SMVhBVmtjQ21pS0hHa0lqU19DWHlIbzJSaWw0a00zdHA4anV3RWpTaXpPX0I5YTFIT3NXakhYOE1NZ3VLcXIyUmc0QVZGMlp6SVJhY0tRdDZwU3gzaGdIMTlxNHVra2Fkc2FIRFBmQkppWlJSNXA1cTlEVjI4MUczMFp4M1pnbER2WWZJN21LQQ?oc=5"
+      },
+      {
+        "id": "6f48334caa1acb064bf4",
+        "category": "Atacama",
+        "title": "Libro del grupo de jazz Motete llega a liceos y biblioteca de Copiapó",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUVLQURZT0NYcnVNYWpMdzdxOXd4aVgwTUJZXzZGSXloTU1Wb050V24wejJyak1lX2RWazF5T3RjYmFxX3B2Y3UwOWE4a25jdnhWQi1EOVZDWXEwSmdYdWpybDNMU20temNQYUF5LXctRy0zNUpNRmI3VU9tMXlDLW4xalRfdw?oc=5"
+      },
+      {
+        "id": "4b05a68e5917fd7cb427",
+        "category": "Atacama",
+        "title": "Copiapó: Fiscalía y Dicrep coordinan canales de coordinación por remates de bienes incautados",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0NwRG5JWEwzSmFFc19WMHIzTFAwVlQyYnhfRUoyMzdlbm5qaHU0Z3J5TVJxR0t6WTFaaDA1NHpLejYtYWRlaE8zOUV4OWViWU9tTmVWRzVGSExZaEc4QVpGa3pIQXZlODZaNDVSZkx4Rm9UaVB2cTVzLW40dFRUdXRnTy1fa1JUZW96cjl4N1ZhU2hza3FZNlRZNGRrbkhiRVloaUsyTUd4SURTVGg4YnhDNnRHczQ3bVVHRA?oc=5"
+      },
+      {
+        "id": "a738a1c8bfa3b23087e7",
+        "category": "Atacama",
+        "title": "Registro Civil Atacama realizará operativos en terreno en la temporada estival",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXVtVzg2Y3dLS25tcTFucFhHSEcwVG55Q3d6VU40WFNCODFaSEZvMG5FcVczaUx2QUI4WVNHdUJvc2IwbVNteENMbi1qNTFFNEMza19qYk9lbFpKQ3Y1Rlh0VWdTUGJWdUtCZ29mRnpGWEtrV2lBRGhieUtYcDFXT2N4d0R0VmFUbDhsandzTHlCcFlvMGxGU0hKUHhNbUxJNWRXV1M5UlphZw?oc=5"
+      },
+      {
+        "id": "ff68734cf07db0bd966d",
+        "category": "Atacama",
+        "title": "Caldera | tiempo hoy, 2 de enero: pronóstico completo",
+        "summary": "",
+        "source": "VLN Radio",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSlpid29IbU1ramZNeUxBVnJnMzhHb3ZFWkxha2Z4M25pYjlWTmM4eUtnSG9Tbmk0czF3R2F1VEpnUUFSZG12dk9rOVVlVndhWFJHQU1FVU50MmRaUC1rSzVpU3NrMTNFdm05YVptSXlDR1k2MmhtY3ZURWxKRTlzVVJEUmtsVnV0T1FWclNJY203LXVhbk9zT0RPb2NBNlFYbjdZY0RyZ1ZVUU0tVHpUSk5obmlvV2cwRUxUQkVKUXRHUEF6ZGNXdFJ1MWtLUHRxdlRHSTJ4TjZZbkNTNWE4aGRDcUZicGdxZDVxQUV5RlQwaWdEbExnQzZuQjRVSTZRWVdYZXdwOUh6QTBBaVlDUmhqTjZsUQ?oc=5"
+      },
+      {
+        "id": "7828182b03679feacc4f",
+        "category": "Atacama",
+        "title": "Capstone Copper Mantoverde lleva la magia del circo a las familias de El Salado y Flamenco en la Región de Atacama",
+        "summary": "",
+        "source": "RadioGennesis",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdi1hZjVZVGJReHZ5X2Z0Z3lqbE16aUkwdzBqRDNWU29GYUJHSGVqMnZtdDBFc0c0V0UzXzk2SU1LWS03T2pyUFFnQnozeXhsWUI2UlVfRFdoblNOYjVMRkEyMTFoOVdqLXhyRVh2OTZ3VXRpdWV3cTNLQzdhbkhnSFZCVHdMR3J2dDhUZmhkZ1hlUFcxWmJlWnhLLWdFZ2hGZUZsNE5kOVFLREtKLUNWR0ZtcURPcnVyX2RRTVVGTlcyQmNpOTlQRjRBTlJTRkZjQjRJMzFWZHE5dE0xa1h5MHlNdkRIdWZ2UHgw?oc=5"
+      },
+      {
+        "id": "b413fce59c5e6e443960",
+        "category": "Chile",
+        "title": "Claves Política 2027: Kast y la oposición buscan su revancha",
+        "summary": "",
+        "source": "La Tercera",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamxsVE01ZUxJZjc1a1pxdklYQjViaGowU2t5bmc2cGVhSUpKV3l4MWJpQWVmX1FFSFZVS1VpYVh3b2Q0YVBsTktjWTEyeW1Tdlp3UzlRbm5HendZYy03aEUzMjVhV1o4Nlh2LXlDV1VveFZqSWVsbFFHaTJEc3RKWjZiVTVUTUxid2tSQ1k2bHZrU3oxaVFuRlAzTUtKUDF3U3RPbjBR0gHHAUFVX3lxTE9xMkxCT0JDbklTVUtmRTBBOWFQajY2UU1mcHNJNmZqV2NIT0FQTkpUb3Y5VFkzbm5SMkdYZEpKNXBkZXg0b1VTeE9XczJvODhsTUpvbjRvNmF4dHpuX0Z1YV92SUxiV3FPTmZiT2h3dEN0YTR2dEdjUmQ0OG01WjBHRmdhSGFGblo2Vzdja0dlLVIzWElpaW1tVmlRcy1zcVVtSFBRaFdDdWhQZnZ4ZXNUREhiMlVNSnVFVzVHQ0pDQ2FCWHF4WUE?oc=5"
+      },
+      {
+        "id": "4e6b12e39cda342514ab",
+        "category": "Chile",
+        "title": "Chile condena ataques contra países de Medio Oriente y advierte sobre riesgos para el suministro energético y el comercio internacional",
+        "summary": "",
+        "source": "Diario Financiero",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUGlhYml0RFo4Y01GWDZmQzVHcjQ2Z2NBQnRlbkFuR1I1aDkzNWJlclJxNm50WUR3WGkzTHpmaU1RWGo0VGRCWHA3cVNoRnZ3UXBuM1NhZHljSzdjeEtWdGpqT3d4aFdhZE1SLXB5OUJSTVhEM0JKdU9ta0hTNUtWYTRBUG9qeWVmX2VxT3ZUZWF6b2xpWXl1WGJZX1p2OE9kM2ViRGdycWVoUWc2NFNv?oc=5"
+      },
+      {
+        "id": "d1d7e13540bfca54f9f6",
+        "category": "Chile",
+        "title": "Chile manifestó su preocupación por nueva escalada bélica en Medio Oriente",
+        "summary": "",
+        "source": "https://estapasando.cl/",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEJLTnk0TWgyb0IzcW5kLUZyS0Q0ek1sTzFkaW1JSnM5WWtBaHdHMjlJVC13ZzV3ZTcwQXFBcC1jd0FkY1c1bzZxazRoMTZ1eWNQZnN2SDhoMWZXcHVOSXhieWx2S1o0S3ctdzY5Y0xuT2NxT3JiZWNQQkxVWlhYbkVmdzUtT2llV3lJR1JpZVVDSVBjMF9XWC1uTkFaTTVrTlBjZHBVUEpWcnc?oc=5"
+      },
+      {
+        "id": "20ede09cdb9f0845388a",
+        "category": "Chile",
+        "title": "Embajada de Chile en Israel explora cooperación en ciberdefensa e inteligencia artificial con CyberproAI",
+        "summary": "",
+        "source": "Defensa.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDJxMlZTa3pZUEZKc3FYcXI5WkJqQ2lWZVJBbE5ZbDM1WW5nZVIyWWhFb2hCTzhsOEhUdG5tRWdjdTJfU3RmNVFMdUttS0NkQVA4RWE0cHdNeVZCWjFwc3oxTVFVNWY5S2NlZ1BRZTVHaUx4ZDNfYUFTaTJuR3hNX0U4eXcyMUlOTTVIa1Jn?oc=5"
+      },
+      {
+        "id": "d94ea6b4fbf41a8fd3e1",
+        "category": "Chile",
+        "title": "Homicidio en Puente Alto tensiona los límites de la seguridad privada",
+        "summary": "",
+        "source": "Revista Seguridad",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFJMb3ZjTTU2TzVSRFBmZGJkZ1hLS2VrSG14Q254d0R2QmJzRmdfRG94SEpfdDliTEtOc2N3RUthVzlaazdPSHREV2I5SVp6M1o3R2ZyYmM2a3FGdURXWnBZd2sxQmllNkg2b01ZemJkUk5lVE1rZlZiSmJDbXZ1b1JzWW1PUE5ad2NWQXFtRFByNE1NQVJRNjh0QVBVQl9zVkdlVjc3M2RyMmFlQWc?oc=5"
+      },
+      {
+        "id": "0e75c90eb978ae5165db",
+        "category": "Chile",
+        "title": "Quién era el guardia de seguridad asesinado durante un asalto a supermercado en Puente Alto",
+        "summary": "",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPaFZMdEI3YlRSazNJS3pvaGd5MmtCQWo1Q3lNMlFseGpyTE5LY2FKaGtfTHhtYW0yX2lIXzUtbGhDNnZQb2ZlNEZFcWNsc3daTHUxOVZOMDJBdXJMOXpkWmt0ekZPcm8xczU2ZU1UZUJfNTMyeXh2c2VRLS1yZW1XYlVPbHFGOFhEOF9QRnZpX1QxaWplbDFBQy00Z3g2cENmWVYtNnFVQjVORXVwWklrdXkyVXA1ZDZIdWktR29LQk5oRHRLTFRyeVBkNGtRNldqTllzRk9GZGZMMWp2SDRIX3pKWWZEbExjNEVNeEVaRExfTkhFVlBqZWwxcHR1MjhQTGMxSg?oc=5"
+      },
+      {
+        "id": "c74ae183abbfa0a17d57",
+        "category": "Chile",
+        "title": "Más dentistas, menos salud: el costo social de la desregulación en Chile",
+        "summary": "",
+        "source": "El Desconcierto",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVNSei1WQnZwelZDQXlvaDNBUDNWX0VmVjN1elhsT0xZajIxNGMtb3dUN20zTjFsOG8yQk9IMWhnRGMySENhb0VCSlNOdTNyUFc4YWFjZUU4c1RwNzhJS2V0Z2N1TVVLdHNvTDdsUHBsNjdGT3IyRnFBeXQ0TkRPamViQkNWYk9ZemFXZHZnWGFYMEdtZkluNUpkVmZvcXdCeDZBTVpiVWRzZ2M?oc=5"
+      },
+      {
+        "id": "4aeb1e4e2820f8c63e39",
+        "category": "Chile",
+        "title": "Reportaje | La transformación digital está cambiando la forma de hacer salud en el extremo más austral de Chile",
+        "summary": "",
+        "source": "Portal Red Salud",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlpjZm9kWEYxc1NHd2dwc1BaeWUzNlFoVXhGZzZEQm82ai1PbW9ybzRtWG5BMXlLTzZQTWgweVpwdUVMeGdpZjVMXy0xVUhMQ2RlUzZJSUxUbmcwdGc4WjhxT1NXUDJmc2lzR3FRZXRZcG1naEcxb20wSmZHYUVYdDRrNF9vdlFoci03bFJqbVY4RUtrZFB2TWVoOTRPZTBzdHE0NjFPclQxUTcxdkdVdzBiam1nUHV5OGdNaW9ScURINy1rTHdmWmFQdk5NT2VMLUFPMlRBYjQ2eFp5S2hVRQ?oc=5"
+      },
+      {
+        "id": "9cb489e390c3ee849ac3",
+        "category": "Economía",
+        "title": "Juan Eduardo Prieto: “Estos primeros ocho meses han permitido establecer un rumbo claro para el país”",
+        "summary": "",
+        "source": "Diario Talca",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPakRRdDUzRm41SXNQbjJ6QW12ZjZGek5zM28wMFEwNTZSODBqNENGY1V4UlFyVWdaOHhpbG1UdmhWTlNiYWo4WHI4aXRDc0JjdV91bVh5VEpfdWl2RGx3SkJZRmtJc1Frb19vbks0Z1JxQ0FPbTh4LWJhQm1CWWFtQTllYThnSDRSbTlUZ25BVi1RekdKRHdoNmoxdUhoTG14UEVMZW43aFNXdUpLQlY3dldVQXdPVnpQbFRBMnpEOA?oc=5"
+      },
+      {
+        "id": "d8dedf4b8b4bdcc4fe5c",
+        "category": "Economía",
+        "title": "Ñuble proyecta inversiones en energías renovables por más de US$1.600 millones",
+        "summary": "",
+        "source": "Radio Ñuble",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMF9jRUFNYU9NU0Q1ZnpoZjBWNkFpYXF0QnlyYUE1UnBZZlctRy1wTFdaR1hDRkU5Tnhfc0VUSGVFV1BhYUN0XzdHa2h0VVpySGhnSlZUM1lSRDFxaFRCYldRaGRZVmNsNzQyUExpaEZVQzRfNVd3TGRJYWk2bW5vTW14M01DeDVHS1J0ZGczNzVSQkJGQ0d2UjFBME4zUFRsYjFIa1BmeHZ3SDVyaW03VnV3RzU?oc=5"
+      },
+      {
+        "id": "533443d1b85352460989",
+        "category": "Economía",
+        "title": "Industria y logística: dos pilares fundamentales para el desarrollo económico provincial",
+        "summary": "",
+        "source": "PRENSA GOBIERNO DE MENDOZA",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEl6Q2VHRTlEcTRPc2pNSmNYQ2l6RU1feVpaZWxqRDNrWTh1alg4a05oOXhmR3B6TWZYN3FNTjZRYTNteTZCVTl1QUM2a1ZQUDhpY0ZucnFfR1hna0hmWHJ5X203NGlacVk5V2EwQUs1MkNPNVVMdXFLQnAtU2MzTUFpVkl0QzBmWTdEeDdSYUl6NEdEZlBBcE5vRjhZMV9jbGxjNEdweVlxT1F0ekZOZXl6LWdOWXpydXc?oc=5"
+      },
+      {
+        "id": "4aefbf598623fad583b7",
+        "category": "Minería",
+        "title": "Trabajadores heridos tras explosión en mina de oro en Andacollo presentan demandas por $100 millones",
+        "summary": "",
+        "source": "Atacama Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFROMkNMbWp4ZXYyWHdaUjRfUnlOeUhQS0djLUYydkFQdGdRZTRQQ1JGckNaX2ttZzRhMFNWa2c0VkJYZjhPcmQ0WlBmOE1RS2RKTHdfeFZNRzRtQzFtdG02U2lLMVF4QnItZHpTZzdRekU1bXVjbThpZzFSZkFnRXFFSjNRTUtMbTV2T0xSOUJFMnQxdHVhX20ycXhXQk5UWC1FdzhPSkRpcFV6eEF5WllsRkFSMlhYSmExTUlyaWlUNTVwVk8xbFdRVjNJaHhtNGNJNWUzSjlfUQ?oc=5"
+      },
+      {
+        "id": "eef57d6b13be9e74ffcb",
+        "category": "Minería",
+        "title": "Caleta Chañaral de Aceituno estrena su planta desalinizadora",
+        "summary": "",
+        "source": "Diario Chañarcillo",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wYVZPRENlLTU3VVBHSGc3WTk3dWhOVThTV1RNTWMxZXI1eWw0NElIT3BBOXBfN0VpOWpFN2VsdmEyQ2VHYmZUQW5QaGZrRERENnBmdUZuMEJtVWQxXzZSeGVEZFJHWkRENjZBQlNZQ1YzWm8wUnNQSGV0NW0?oc=5"
+      },
+      {
+        "id": "5a88014099ecb590b053",
+        "category": "Minería",
+        "title": "Pascua Lama: advierten riesgo de contaminación del río Huasco por deshielos y posibles desbordes de aguas mineras",
+        "summary": "",
+        "source": "madero.cl",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZFFkNDRrNDZtQWI1WEpkeDFUMkY0QURNdEZXalg0dHBzTkJ0T3hGTmZqVzJUeGhYSnh6U2JYMnRKdUIxR2RwXzlSazBoQVQwSUxLWC1GNUQ2dU1LWmxlblRKWGtldE5nblp3UGVaVk9xUFBfMXJtVEpyNFRTeXkwUjZfTHFuMHZlV3JEN0dSSUJoS2JQTVhOVm5wSmYyTzhkRUpieVpRN2FZWUxUbGV2Y0M5ZkxSVUR3dWJpRG9nTTlWRjZXSG9nNHE0WQ?oc=5"
+      },
+      {
+        "id": "b6df76e14a3c6e817283",
+        "category": "Minería",
+        "title": "Antofagasta plc recupera derechos mineros estratégicos en Estados Unidos y reactiva las perspectivas de Twin Metals",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGJiRVV2MGRGdzJnNmdoNkYzUlp4R2xCNzJpVTBLTHJHdldUSkhqc2xPMXkybm1BbkRCSUFxOWxjTGdickxiVDNjTFlhT0VrWlM0MF85bG96b3dwWXVJSm5KM2FBeGtFOV91RFdIa3d2Yk9GX2djNDdpaVFSc0FNU1pwcC1WaWVYN2UxbDlPWENod1A3RHdGR3UwelpIeTYzcktEbTNuYi0yU2p5dERubk4tMXdreXc0WGZRTEk3R1lUOU1zdHNMUlBGX3h5c3pZMGVUaQ?oc=5"
+      },
+      {
+        "id": "e69d6afcc1005e1d3e56",
+        "category": "Minería",
+        "title": "Los Bronces: Anglo American completa el 60% de las medidas exigidas por el Gobierno y disminuye el riesgo de racionamiento",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZVBNM0N5X0hmM1BIZHRaeGlzcmdfWlptTmR6SzhVZF9qUFllSEZGYXdLVTk3ME1PY21DVWdtU0Fwai1hOU1ua1BZWmh6UjItWTY0cmJfX3dDODlMSWFaY0NUZG5OS3V2blVTdGhLVG5LQVRPb1UxeWQ1Q1ZSYkdHSUxHMU1WVXFVMjloaEU0VzFMUUd0Ry00TVdNcjlrRE9yS0xpSFl1UWlJbnQxOWE2czVhMHBkQWpwakZLNllVQVY2Z29mQ2szRFY4TzRNUUVZTm1tWGlZdndaNlk?oc=5"
+      },
+      {
+        "id": "d705dc2f153d026f71ce",
+        "category": "Minería",
+        "title": "Chile abre camino a una negociación con Estados Unidos tras la entrada en vigor del arancel al cobre",
+        "summary": "",
+        "source": "Revista Digital Minera REDIMIN",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjZfOXRnek9JU2piTnNFNTNZQzRNdjg3UTVtVmd1QS1uanpWV0xGOVpzRDZBZU16X0ZDakRSRFFVX2x0MXRCeDlodEZyZGdfUUJXWmt2WnhmdnAwdHZmMFdfSXlOc0tDLVc1XzV5T0VVLWpmb0tnX3FIYnZqN3dLcEtjYldwWDJFYVRrWURYM24yUjJicEdhNDRaaERNNk80Y1lYQkdQcjdCOThkVF8yMGgyVlp3Z09paUJBTHFlOHM?oc=5"
+      },
+      {
+        "id": "93c79d6344182f8e0401",
+        "category": "Fiscalización",
+        "title": "La Agenda para fiscalizar relaves que el gobierno de Kast sacó de Contraloría y que podría revivir en 2027",
+        "summary": "",
+        "source": "El Desconcierto",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWwxenBUeVdKMmJXZy1hXzBRUWhSTjhZSFlMM1dCdGN6ajZYaVJnd1puRXVRM242d0FtVThXbTlzT2w5elpVdGpHLTNpSlVXT01PZ1VvdVhRcUR4blpiQlhpeElSRjN3QVJ3OHBkRFQzZ0cxcEREeHJPb0M5YXc0NWhJZGhLNmVCSS1rM0VIM2R2VjhIVW9jM3hvVG1Ja1d5TW1aN2xxb1phUlQxWVdYWnQ1MHdQbGF6akNZcy1OUGlhZ0s5ZGhxZ2Fsa053c0tzaWdoeQ?oc=5"
+      },
+      {
+        "id": "d8b447294329eb55a150",
+        "category": "Fiscalización",
+        "title": "Contraloría fija reglas para desvincular docentes en los SLEP",
+        "summary": "",
+        "source": "Diario Constitucional",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSFE0cGNkYlFOMXBCSmF3cThUYXhhZXBmVnlQZGJQQlBRdEw1TUg0X1A4ZXZ6VmlBaHdEQjN1RzB1R1VKUXYtNlk3b3dmdWxwdnhWcWdpSDZ2enl4ZWNGempfblFiekdaY3Rqc3dRb0tWeHpWWGwtbHowbmk3bWUzby14bzEyVGVZQWxGejNzT2ptRHhxSXZJSWpweVM0N2tKeFppT0cwdWNQYS0wVWJUWVZaN3lpQ0pHRE1GTkVtUUhxZzYycktPcmxIVzFQX0NpZFNsdlBCTzZ5Zw?oc=5"
+      },
+      {
+        "id": "ec913561faba9b51e0dc",
+        "category": "Fiscalización",
+        "title": "CGR detecta escaso avance en plan de desastres en Lampa",
+        "summary": "",
+        "source": "veredictum.cl",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ljTDQ0bWE5N2ZTRTItTEFJdi1VYjF2NTdRS1VvSHcyTVRVdnJOZ3dWMFhzNHNEakNYeDkxMXVaeFN3bkxTYWQ4anlRYTRpdWZjR0U4dHhMN0ZKSWRuR1J4TmY1a2hDSXkteWhfTFFBd3BpTk1ibXRSbFF6YWZBUFdpeUc?oc=5"
+      },
+      {
+        "id": "1020d1e9266286dd7a45",
+        "category": "Fiscalización",
+        "title": "Caso Kimün: cuatro acusados reciben veredicto condenatorio por delitos vinculados a fondos regionales",
+        "summary": "",
+        "source": "Diario Constitucional",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeTNHcU8zNlJCS3haTGhkVXBRM3pxb3luc1BBczU0TWlueHBobmhjY0dUaW9VTzFSaFN3cnIydWEtY3dIZjROLTlFNWdHTHU2anE1NjNCRzdzT2xkZG0tWFNCNFRPNmZSX3QwMnBQbmUtNE14WHNRQlNERWlmM2dycU5KcTRiLVBsWHY4cmNnQzM3dFpXYl94U0xnWDIwRm5fcUVGaTJRTGphWmZyRUhoNEdSaFFNTmdDLUVzTlJSb25QVDBwSFZWQ0VrVlNQV2g0LUIzRzJWLVJTN3FoV3c?oc=5"
+      },
+      {
+        "id": "c85877677ba858808221",
+        "category": "Fiscalización",
+        "title": "Presupuesto 2027: ¿Quién decide el gasto público?",
+        "summary": "",
+        "source": "Portal Metropolitano",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQUdrbzlQV1R4VHJYWlVfc1lUUVlIb0NKWVgxNVdSTEZmY2R4Nllpei04ck5xc3FjV21LVFFuSzl1eFhHeGpGcXlnVVRoSzhOSGVZUEJodUJfbmNxa0lGMlhFY2hWaV9TRjA5dmdDaFpPS3hVMWR4dEF1Q1E0NU81TGlXdWw?oc=5"
+      },
+      {
+        "id": "0847c613daa5558949cb",
+        "category": "Fiscalización",
+        "title": "Qué es Aprende.Infomigra: capacitaciones gratuitas para personas migrantes en Chile",
+        "summary": "",
+        "source": "Infomigra",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckJGanctOHVyUFpEVFJrOVhUNEszTmY1a0oxYTR3Um1hejluSHVVVFF0RTd3MGRGMVBwd1A5aGxwLWFhdWpvdW5GY2NYY0RkM0Y2LWZZVkZ5TS1CNDE3T2FtUTlaMV9qSDdhTUU5VTY1QzhHaVBuLU15SVk5TXVUR0hR?oc=5"
+      },
+      {
+        "id": "8580b93e74601cdee1d0",
+        "category": "Mundo",
+        "title": "Los mejores destinos turísticos para visitar en 2027 según la BBC (y los 2 que están en América Latina)",
+        "summary": "",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44WDlxYlZ4MVZXcmU2OUE5MXVXNWlIQ2JJSmZpREtkamlldl83WWo2cmhZdFotLTJBZ2xkYnZWeGdMUWxib1VlbVhqTnVNSDhLekZLbm1lc1NER0lh?oc=5"
+      },
+      {
+        "id": "4fe9224f44243544bf94",
+        "category": "Mundo",
+        "title": "Vídeo. Últimas noticias | 02 enero 2027 - Mediodía",
+        "summary": "",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZFBfSURqVDZnX1VXRXRfMmNDVFllQ29NOXpYbkY5aW1yMXdZcl9WdXU0MU41TV9hbzd6cnpaVXN3TTVacUFpdVJYaWl6cjF2a3JjVHpjU3FKOGkycjVPSE80NDBTOFJQMVVjcWxuODUyRnFxMWtkOVpIU3ZPMnBfeDYtSzlQSG8?oc=5"
+      },
+      {
+        "id": "48c5dd4516a839ac6cf6",
+        "category": "Mundo",
+        "title": "Ataque de EE.UU e Irael a Irán: Teherán responde con misiles",
+        "summary": "",
+        "source": "RTVE.es",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeENnX1U3WGxDSEtVNk1FQUhQWml0U0VzY2s2WHpBM2lXeFlsck1yaUNMQXI0Q0ZGenM3M1ZTQVUxV1VwdVpvRUxSWU44T285My1vaXRhLUpVdnV5TnJHMHJ1d0VEVk44bmlXWGZha1Z4cXZtM05aTVhWaHJxWDU0UGZZQkZ5RFl4TVE0VTFVT2RXZDIyczdCd2g5ZW1XSTRUOHZjLQ?oc=5"
+      },
+      {
+        "id": "c5d9ac026d991015756b",
+        "category": "Tecnología",
+        "title": "Parlamento chino plantea una ley para impedir que la IA escape al control humano China propuso una nueva normativa para exigir a las empresas de inteligencia artificial (IA) que eviten que sus tecnologías queden fuera del control humano o manipulen a lo",
+        "summary": "",
+        "source": "Instagram",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WcVVranRPRWZvZFYzZ2hsbnJDdVFVd05pUHQ5Q1lPRy1LaGxWb25rMHhveTN1RmxuWVVBakFERmJzVzJIQ2dpVHhPR3IwY21Jcnc?oc=5"
+      },
+      {
+        "id": "62ea23d3eb62efa05363",
+        "category": "Tecnología",
+        "title": "Columna de opinión | ¿Cuánto cuesta crecer en tiempos de Inteligencia Artificial?",
+        "summary": "",
+        "source": "Portal Innova",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhGYVJ4UzRXcVVoSDFqQXN3VktuXzEzTWpyb2VUd3BYTnlBNGs1VlFkcWdmRG1vNjNMUlN6R2dROERJSGZLeEdvQ3VlNXFFTlZzTXpYbUg0SHM0Z0kxSnIxTEFzU21IQ0hQYXQxN0NaTm9FSU8wSjctTVprdkExb1VqUGpFb2FJVUh6MVB6S1ZtbWV1LVM1UTJzbFU5QlozR1RWcQ?oc=5"
+      },
+      {
+        "id": "0c1f7e6e6be8afbf74f8",
+        "category": "Tecnología",
+        "title": "Cuando la IA se convierta en un estándar ¿Quién llevará la ventaja?",
+        "summary": "",
+        "source": "G5noticias",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamNfZ3VFQTVzSXNBa3k4NUFIZlN2T0gwTk1PNll5STJ2NG1iUi1Va2I3eENZSDdHQUdtNGU4V040LXowa1QzSlU4SHpUckNJOTFQTUxwOUVqNDVJVl9qMHRkMk45Vl9idm1mUkR1cWJtSV8yQ0tKbkx2dC1mNmxBRHVDR1ZHUlc3OWJPSFdWMUtFX2NuSHNiaVNIQTdBaVhR?oc=5"
+      },
+      {
+        "id": "b40b605ea15cd7c851bc",
+        "category": "Deportes",
+        "title": "Universidad de Chile vs Deportes Concepción",
+        "summary": "",
+        "source": "TUDN",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUhZejVLc0MtQkhhcHNxVEZxaVpZRDEyblZPbVgzNko1YnU3eWU5LVozNjNCT0k2dzRCUlBCU3NiUWR4OEpxLU5ubk1tc24xNTJiMGRlR3F5ekRKX1QyMVU1dEloZEtGWDJNUUJmQUtTdTdKQU1WRDdNaUQxR0dWWXYzR2lhYmRhd0JwRjZVWTBrZjJGcE5TSlFfRUgtNUJ2NE1LSDNsZjR5a19MdldOUFNMcVVTcTJfeGE4?oc=5"
+      },
+      {
+        "id": "35de5570c68f5fc48c23",
+        "category": "Deportes",
+        "title": "Un fichaje europeo remece el fútbol chileno: “Acuerdo total”",
+        "summary": "",
+        "source": "AS Chile",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1Y2VUd4WG5iSmNoYV96Tm9XREV5M25XTnJTLUtXYnNxeEhSdlNRb1pOelRud1ZmT0trRExldEdZaDltb0VQTWFJdExNbFUwOGQxbUFmaHdreXBHU1cxR3ZCOWpFdU90TVV1MUZqRVJNZnh6d2YzTVFKcVBuYTc0N2dpTlJITzRkMUpuek11WFBOY1ljbllfRjNaQk3SAbABQVVfeXFMUFlPMDc3bFNfSmJtekhOSUR1YzZlNm5PWTNRYU1aNzVfcWNnLWM4SWVSamdtRkRhVU1BXzVqd3RQYlFoLUNsdEZLNHk0S2FGaUpuV0VDTEotUlJyMjA4X2pYeDF4TVlidDJmLTd1OUVkMUFBWHFLT213XzExUWttOTh2S2swVEFLWmlTQW9NMm9iZUNSS0ItMXB0Z3NGbDY1WHRpbmVOQU40clFqYnFlbXc?oc=5"
+      },
+      {
+        "id": "9da152db4a7e9eec8145",
+        "category": "Deportes",
+        "title": "Mercado de fichajes hoy sábado 2 de enero: Pino y Matías Fernández acuerdan con Everton y Luis Guerra vuelve a Chile",
+        "summary": "",
+        "source": "AlAireLibre.cl",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFVYWjQyX0NRQ1VIYndYeUUxTFg0VVV4ZnNpTE0zX2hfMkVLaXUtdFU3Q09WM0tnVlVCb29sM1RMQ1NTN1JsdllkamRTMmU3S3NFa3NKVFBTLWpUUXNsMEdkalB0ek9TbmJBTXUtaTBpTDhLbmlRWHZ1b2g3bm80MmpCSE9jLUFRMXFTdW9GT0xFd2xacGdDWg?oc=5"
+      },
+      {
+        "id": "1802e22603164baa92ae",
+        "category": "Música",
+        "title": "Cuarteto Matrice, sembrar cuanto antes el interés por la música clásica: \"Se cree que las entradas son inasequibles, pero ver al Real Madrid cuesta 100 euros\"",
+        "summary": "",
+        "source": "La Razón",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOUXpfaGFodER5ZUE1UmJEZVY2cWF1bm1ldnRGdVR1WW5mYkc0UDdJT2twbkxiNjlucV9XN05lSnVGNE1pZVZXcTlKWUlPMVBQX1hlOFZZTGtDc3ZBNk9IVnp2ZG9HOGFtSjhFdU8zbWlXM2hVTUFwTUsybHR3R1o0NHJhTnlLRG9TQ1ZGN1R2RHhhZm1JbWZDcDQxN0tXeDF6ajhETW9qM0NjTW5FSDdId1RROG5oUG40T2U4dUtQamwyaGlhMU1acXhmcXFncmw5YVRTM2w3UUVvbFlOZ2ctMkhDOGtxSlF1UnI0MHNHZWVyYkRra3RvOEw3ZVVHeFZpNGxnb29wVXFWQm9RdGJ2aV9nYTE2cG9VY2o4anBOdUlUbzdFTEMtONIBvAJBVV95cUxNRVBJT3ZfZW4tQ1ZNSmU1bENIeXhkNjViTXZZX1dtdC1fT0E0STc0T0ZXZHVvWWx0bkNhMmd4N0ZISFE2eC05UEpBRVJ4Vk5MZ1VHYS1KNmVVZVlpRHdVU3dhakNzbF8zamFDZHNFZFFhcUxVOEhDVFJkajBSX1czYjVDY2laYmdLWDFuV2VQRjlzMDJYSzNIZGE3LXJRUzBkVVR3aWRQUUtLdEd2TmR3dUFXUHdBb0Z6RTBzY29jZU4xaC1DODJpaFZiOVJ5alM1QkdKaFNXWS0wQnJpakstWHI4YVVZNDEtdTVsVGtZUk1YR1c1V0lDQk9tZ0J0SElMaFFSejNMcjNIUkRSUjJaUG1TNGh4UUwzX2RZVWp0eXhpYlZKRTdOMExLMWNXWDIzdDFQUmhON2tyaUxS?oc=5"
+      },
+      {
+        "id": "37e3ca2a8f82cf81ed6a",
+        "category": "Música",
+        "title": "Radio 3 pierde audiencia: tiene 370.000 oyentes frente a 218.000 de Radio Clásica",
+        "summary": "",
+        "source": "La Ganzua",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ2FfSXRHWG9FSF85M3lPRl9BZHpzQkVkUGZMY1RVbi1tQkg5bVItZGN5TkhManRWVUF6OEFnTFNTV3p1WWNMR2ZsakNDNzJEdEZUek1mNTdXNTNnZU9Xb0lWcmY4YzEtSWZpM1JxSlg5RDc2OXVITFBSd1dQelp1RWZaVFJDWl9fZTJfV0ozWnlneGI2dUQxdkMwbDFSLXpSVGt5VHg2WjVXaUFZRm9sTW9LLWVOdHB2OTA2OA?oc=5"
+      },
+      {
+        "id": "7bf8e55ab19575cfa179",
+        "category": "Música",
+        "title": "La espera podría estar llegando a su fin: Chappell Roan revela cuánto falta para su segundo álbum",
+        "summary": "",
+        "source": "Rock&Pop",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaEdkV0ZxOUllclFiS1VYUERrUWdCeHZaNUtjR2lPT0oxRlNGRG9ZaGJrM2ZpUUdKX3g0WWs1WXpRamp1OVJNdmxEWlNGMGZFVnhOZE1aZWhFdmdFUWhRc3ZIbzBjcWlaR1M1THdGY1A2OW45NUc5WG1Sbk1ET0ZUWVJMM2k0dXNkZldwTWNmU3pwUGRpci1kLU15U3BaYjlJTVA4Y01JbTZvM2JqWkJENHZpNVJudldHblpvaXpfam9QSXNlYkNobEVNVdIB0AFBVV95cUxOU2F1VXMzZmxvbURaRzNDLV9kaUc2VnREYjgxZUxCbFdfRGhXTWstN0Roa2N1Yi1oMzF4WExiUTBNMDBKVGpvbGtBYUc4SWc5XzRCQ0RzZlFySzk4MTV1MTBJUm83WGJURGY4di0xYmRwSGhpbmFCcnY3dzRpZDMweFh0Y3hqSWRZWHBFc01XdEs4TXpSQ1JzZ1ctOWlUQUR4bE5UcllMSjNmbTcxV2NWZi1yRWVWWjhFWldqbERoejhmSWx6TmNnd2ZPZ21rZVlT?oc=5"
+      },
+      {
+        "id": "3344e29107eb31c2bd39",
+        "category": "Música",
+        "title": "Muere Louie Pérez, cofundador de Los Lobos, que popularizó \"La Bamba\"",
+        "summary": "",
+        "source": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXM5MVQ3bmtpZzRuSGtteWQ0TlBvb0tHWnF0cTV6dDlxT0F0WUZ2Mkx2dkZKYmFvS3duTkx1MDFFSjlKNk5ncDlSSDQ1WjVHM3JjbUVqSGM1Rmk2WU9xNGFpekNXUkNPWHc2M0RIRWNUbVBFTWp0Q2JxMUpBMGpqRFRGNDZqcVFMMW9jUkswVmZvX2ZTYVJrYjZ3QmVhV09Namp3ekxpMXhJR2N30gGsAUFVX3lxTE1iRTNZWkE4YzFkSGJiWVVLaXAxSGxFMmRvMV9oWWlsY2wzaEI3MzQtbWhHMEJubTRYTVctOE52QzlEVEF5YVBpZlo3UGFPV05iRlR4bFhha1VrbzI0dUtSTUZFeFRHVTF0emN5YVN6cElCWHRlbjZyNnRQeF8weFkzTXV1ZFpsWXRxZll2ZWN2ZGhRMmY2X3Iza0xCSWxiajI0R3pZM3JtOWxSMXI?oc=5"
+      },
+      {
+        "id": "musica-2027-01-02",
+        "category": "Música",
+        "title": "Louis Armstrong — What a Wonderful World",
+        "summary": "Nuestra recomendación musical del día. Una canción para apreciar las cosas sencillas.",
+        "source": "YouTube",
+        "url": "https://www.youtube.com/watch?v=VqhCQZaH4Vs",
+        "videoId": "VqhCQZaH4Vs"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "articles": [
       {
